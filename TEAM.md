@@ -1,23 +1,32 @@
 # TEAM — Danh sách thành viên nhóm
 
-**Bắt buộc:** giữ tệp `TEAM.md` ở thư mục gốc của fork nộp bài. Liệt kê đầy đủ mọi thành viên, **bao gồm nhóm trưởng**. Thêm hoặc bớt dòng cho đúng số người thực tế; không để dòng điền mẫu trong bản nộp.
-
-- **Tên nhóm:** …
-- **Nhóm trưởng:** …
+- **Tên nhóm:** ZuKa
+- **Nhóm trưởng:** Đào Quang Huy
 
 ## Thành viên
 
-| STT | Họ và tên | MSSV | Vai trò | Phân công |
-|---:|---|---|---|---|
-| 1 | … | … | Nhóm trưởng | … |
-| 2 | … | … | … | … |
+| STT | Họ và tên | Vai trò | Phân công |
+|---:|---|---|---|
+| 1 | Đào Quang Huy | Nhóm trưởng · Điều phối và quyết định | Khóa phạm vi, can thiệp A1, chốt memo, nộp link fork |
+| 2 | Vũ Văn Chủ | Bằng chứng và QA | Kiểm bằng chứng Day 23–25, nguyên nhân A2, chỉ số M1 và M4 |
+| 3 | Vũ Đức Anh | Workflow và đo lường | Rà AS-IS/TO-BE, bàn giao, chỉ số M3 và M5, luật quyết định |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
-Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Ghi việc thực tế đã làm, không chỉ chép lại phân công ban đầu. Không cần tạo tệp riêng cho từng người.
+### DaoQuangHuy
 
-### HoVaTen-MSSV
+- **Công việc đã làm:** Điều phối nhóm và giữ repo chung. Cung cấp repo và nhật ký AI của Day 23–25 làm bằng chứng. Dùng Claude Code để soạn nháp dashboard, memo và mẫu pull request kèm bảng căn cứ (can thiệp A1). Vì là người soạn nên không tính là người rà chéo của bài này.
+- **Minh chứng:** [dashboard-v2.md](report/dashboard-v2.md), [decision-memo.md](report/decision-memo.md), [mẫu pull request](.github/pull_request_template.md)
+- **Điều đã học:** Các tệp khớp số với nhau chưa có nghĩa là số đúng. Ở Day 23, con số 16,5 triệu đồng khớp ở mọi tệp nhưng sai từ giả định, và chỉ lộ ra khi có người khác đọc. Vì vậy từ nay cần chốt ý chính trước khi gọi AI và để người khác tính lại số quan trọng trước khi coi bài là xong.
 
-- **Công việc đã làm:** …
-- **Minh chứng:** … *(tệp, mục trong dashboard/memo hoặc commit nếu có)*
-- **Điều đã học:** …
+### VuVanChu
+
+- **Công việc đã làm:** ⚠️ CẦN ĐIỀN
+- **Minh chứng:** ⚠️ CẦN ĐIỀN
+- **Điều đã học:** ⚠️ CẦN ĐIỀN
+
+### VuDucAnh
+
+- **Công việc đã làm:** ⚠️ CẦN ĐIỀN
+- **Minh chứng:** ⚠️ CẦN ĐIỀN
+- **Điều đã học:** ⚠️ CẦN ĐIỀN
