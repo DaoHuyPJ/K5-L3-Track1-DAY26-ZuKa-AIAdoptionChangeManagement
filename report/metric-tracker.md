@@ -4,15 +4,15 @@
 
 ## Baseline Day 23–25
 
-Số dưới đây nhập lại từ dashboard mục 2/7 trên nhánh rà chéo; đã kiểm phép trừ thời gian và tổng hợp. Không phải kiểm chứng độc lập nội dung commit nguồn, không phải dữ liệu pilot mới. M2 = 0 nghĩa là chưa có dấu vết người thứ hai duyệt trước mốc xong; trao đổi ngoài GitHub vẫn cần Chủ/Vỹ xác nhận.
+M2/M3 nhập lại từ dashboard mục 2/7; M5 đã đối chiếu trực tiếp `committer.date` của sáu commit gốc qua GitHub API ngày 12/12/2026. Không phải dữ liệu pilot mới hoặc kiểm chứng lại toàn bộ nội dung commit của Chủ/Vỹ. M2 = 0 theo bằng chứng rà trước mốc xong được dashboard mô tả; xác nhận của Vỹ về Day 25 đã được bổ sung trong [biên bản của Vỹ](review-dohongvy.md).
 
 | Lab | M1 đạt / đã kiểm | M2 lab có dấu vết rà trước xong | M3 điểm sửa sau xong | M4 lỗi trọng yếu sau nộp | Nháp đủ phần (UTC+7) | Bản cuối (UTC+7) | M5 phút trôi qua | Phút rà thực | Nguồn |
 |---|---|---:|---:|---|---|---|---:|---|---|
-| Day 23 | Chưa đo | 0 | 11 | Chưa đo | 09/12/2026 11:08 | 09/12/2026 13:04 | 116 | Chưa đo | [Nháp ef741f1](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [cuối 9a5fab5](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5) |
-| Day 24 | Chưa đo | 0 | 2 | Chưa đo | 10/12/2026 10:00 | 10/12/2026 11:17 | 77 | Chưa đo | [Nháp 2b2ab4f](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/2b2ab4f), [cuối ecedf5b](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/ecedf5b) |
-| Day 25 | Chưa đo | 0 | 0 | Chưa đo | 11/12/2026 18:24 | 11/12/2026 18:47 | 23 | Chưa đo | [Nháp b99d838](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [cuối 6b46cdd](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/6b46cdd) |
+| Day 23 | Chưa đo | 0 | 11 | Chưa đo | 09/12/2026 11:08:36 | 09/12/2026 13:03:48 | 115 | Chưa đo | [Nháp ef741f1](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [cuối 9a5fab5](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5) |
+| Day 24 | Chưa đo | 0 | 2 | Chưa đo | 10/12/2026 10:00:27 | 10/12/2026 11:17:10 | 77 | Chưa đo | [Nháp 2b2ab4f](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/2b2ab4f), [cuối ecedf5b](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/ecedf5b) |
+| Day 25 | Chưa đo | 0 | 0 | Chưa đo | 11/12/2026 18:24:36 | 11/12/2026 18:51:17 | 27 | Chưa đo | [Nháp b99d838](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [cuối 1e1d87a](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) |
 
-Tổng hợp: **M1 Chưa đo; M2 = 0/3 = 0%; M3 = 11–2–0, tổng 13, trung vị 2; M4 Chưa đo; M5 trung vị 77 phút.** Phút rà thực Chưa đo, không suy từ M5. Không cộng Lab 26 vào baseline ba lab này.
+Tổng hợp: **M1 Chưa đo; M2 = 0/3 = 0%; M3 = 11–2–0, tổng 13, trung vị 2; M4 Chưa đo; M5 = 115–77–27 phút, trung vị hiển thị 77 phút.** M5 chưa làm tròn là 115,20; 76,7167; 26,6833 phút; trung vị chính xác 76,7167 phút. Số 116–77–23 ở lượt đầu đã được hiệu chỉnh; Day 25 lấy commit cuối thay mốc tích checklist. Phút rà thực Chưa đo, không suy từ M5. Không cộng Lab 26 vào baseline ba lab này.
 
 ## Cách điền kỳ thử
 
@@ -25,7 +25,7 @@ Mỗi lab mới dùng một dòng theo bảng dưới; không tạo số liệu 
 - **M2:** Vỹ xác nhận dấu vết người không soạn duyệt đúng commit cuối trước mốc xong. Lab thiếu dấu vết ghi 0 theo quy ước; kỳ không có lab ghi Không có dữ liệu. Tự rà của người soạn hoặc đầu ra AI không phải lượt duyệt độc lập.
 - **M3:** Anh ghi ID vấn đề, link góp ý/commit, lý do tính là nội dung và thời điểm so với mốc xong. Một vấn đề sửa nhiều tệp chỉ đếm một; lỗi trước mốc xong ghi riêng. Kiểm điều kiện ≤2 ở từng lab, không dùng trung vị để che lab vượt ngưỡng.
 - **M4:** Chủ lưu link bản nộp, ngày kiểm, số nhận định/số trọng yếu đã kiểm và nhận xét người chấm. Đợt mới kiểm trong 48 giờ sau nộp; lab cũ ghi kiểm hồi cứu. Chỉ ghi 0 khi đã kiểm và nêu rõ phạm vi, không tuyên bố toàn bài không lỗi từ một mẫu nhỏ. Ghi sổ lỗi trong 24 giờ từ phát hiện.
-- **M5:** Anh lấy chênh lệch thời gian nháp đủ phần đầu tiên → bản cuối, dùng UTC+7. Sắp các giá trị để lấy trung vị, số phần tử chẵn lấy trung bình hai số giữa. So trung vị kỳ với 120 phút, giữ từng lab để tìm chậm trễ.
+- **M5:** Anh dùng `committer.date`, lấy chênh lệch nháp đủ phần đầu tiên → bản cuối đến giây rồi chia 60, hiển thị UTC+7. Sắp các giá trị chưa làm tròn để lấy trung vị, số phần tử chẵn lấy trung bình hai số giữa. So ngưỡng 120 phút bằng giá trị chưa làm tròn; chỉ làm tròn phút khi hiển thị. Giữ từng lab để tìm chậm trễ, không bỏ commit hoàn thiện hồ sơ chỉ vì không đổi nội dung chính.
 - **Phút rà:** người rà ghi từng phiên bắt đầu/kết thúc, trừ giờ nghỉ và chờ. Tổng phút người của các phiên là công sức rà; hai người cùng rà 30 phút là 60 phút người. Không cộng thời gian chờ phản hồi vào công sức.
 - **Tổng hợp kỳ:** Anh tính M1 theo mẫu gộp; M2 theo số lab; M3/M4 giữ từng lab; M5 dùng trung vị. Chỉ xét Tiếp tục khi cả năm đạt và đủ ít nhất ba lab; nhánh Dừng một phần còn cần ít nhất 60 nhận định theo mục 9. Dữ liệu thiếu không coi là đạt.
 

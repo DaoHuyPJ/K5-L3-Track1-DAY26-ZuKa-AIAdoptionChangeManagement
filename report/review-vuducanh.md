@@ -2,6 +2,8 @@
 
 **Ngày:** 12/12/2026 · **Phạm vi:** dashboard mục 6–7, việc được giao ở memo mục 5. Codex hỗ trợ rà và tính toán; không ghi nhận đây là pilot hoặc người thật đã duyệt độc lập. Các sửa đổi nằm trên `huy/ra-cheo-lab26`.
 
+**Cập nhật sau khi lấy phần của Vỹ:** MSSV của Anh là **2A202603714**, đã đối chiếu với README bài Lab 12 của chính Anh; bảng thành viên và cả bốn tiêu đề cá nhân đã đủ định dạng `HoVaTen-MSSV`. Phần kiểm phép tính 116–77–23 bên dưới là lượt rà ban đầu theo hướng dẫn. Baseline M5 hiện hành đã kiểm trực tiếp sáu commit gốc và hiệu chỉnh thành **115–77–27 phút**, xem phần bổ sung cuối tệp.
+
 ## Chạy W1–W3 trên giấy
 
 Dùng chính tài liệu Lab 26 đang được rà làm đầu vào. Đây là mô phỏng cách áp dụng luồng mới lên bài có thật; lịch sử bản nháp đã vào `main` trước khi rà vẫn giữ nguyên, không đổi M2 của ca cũ thành đạt.
@@ -50,3 +52,17 @@ Các lỗi tài liệu trên đã được sửa trong cùng đợt rà. Trạng
 2. Day 25 có M3 = 0 nhưng không có dấu vết rà trước mốc xong; ít lỗi được tìm thấy chưa chứng minh ít lỗi thực tế.
 3. Dừng ngay khi có nội dung bịa trình bày như thật, lộ dữ liệu cá nhân hoặc M4 ≥1 ở hai lab cùng kỳ; M1 <80% trên ít nhất 60 nhận định dẫn tới Dừng một phần theo mục 9.
 4. Nhanh hơn mà M3 xấu hoặc M4 có lỗi thì Sửa/Dừng theo mức rủi ro, không đổi chất lượng lấy tốc độ.
+
+## Bổ sung: kiểm M5 từ commit gốc sau cập nhật của Vỹ
+
+Dùng GitHub API đọc `committer.date` của từng cặp commit; chuyển UTC sang UTC+7, lấy chênh lệch đến giây rồi đổi ra phút. Giữ số chưa làm tròn để tính trung vị và so ngưỡng, chỉ làm tròn khi hiển thị.
+
+| Lab | Commit nháp → cuối | Mốc nháp → cuối (UTC+7) | Chênh lệch chính xác | Phút hiển thị |
+|---|---|---|---|---:|
+| Day 23 | `ef741f1` → `9a5fab5` | 09/12/2026 11:08:36 → 13:03:48 | 6.912 giây = 115,20 phút | 115 |
+| Day 24 | `2b2ab4f` → `ecedf5b` | 10/12/2026 10:00:27 → 11:17:10 | 4.603 giây = 76,7167 phút | 77 |
+| Day 25 | `b99d838` → `1e1d87a` | 11/12/2026 18:24:36 → 18:51:17 | 1.601 giây = 26,6833 phút | 27 |
+
+Day 23 sửa 116 thành 115 vì mốc gốc kết thúc lúc 13:03:48. Day 25 dùng commit cuối `1e1d87a` mà Vỹ phát hiện, thay `6b46cdd` khi vừa tích checklist; thay đổi câu chữ hồ sơ vẫn nằm trong thời gian hoàn thiện bản cuối. Trung vị mới là 76,7167 phút, hiển thị **77 phút**, nên không đổi target hoặc quyết định **SỬA**. Link sáu commit được giữ ở [bảng theo dõi](metric-tracker.md).
+
+Đã đồng bộ bảng bằng chứng và baseline ở dashboard, cách đọc M5, memo, bảng theo dõi và mô tả phần việc của Anh trong TEAM. Các số của lượt rà đầu được giữ lại trong biên bản để thấy lý do hiệu chỉnh. Phần cá nhân/kết quả rà của Chủ vẫn cần chính Chủ xác nhận; baseline M1/M4 có kế hoạch đo trước 19/12 nên tiếp tục ghi Chưa đo.
