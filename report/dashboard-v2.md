@@ -47,6 +47,8 @@
 
 **Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35.
 
+**Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi hai người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; nếu chỉ tính M2 thì là 0/4.
+
 **Hạn chế của bằng chứng**
 
 - Chỉ có 3 ca, cùng một người soạn chính. Không suy ra cho các nhóm khác.
@@ -208,4 +210,4 @@ Xét từ trên xuống, dừng ở dòng đầu tiên khớp. **Chất lượng
 
 **Khi chỉ số trái chiều:** nhanh hơn (M5 giảm) mà phải sửa nhiều hơn (M3 tăng) hoặc còn lỗi lọt (M4 ≥ 1) thì chọn **SỬA** hoặc **DỪNG**, không tiếp tục. Chậm hơn baseline 77 phút nhưng M1, M2, M4 đạt và M5 không quá 120 phút thì chấp nhận.
 
-**Trạng thái ngày 12/12/2026:** M2 = 0/3 và có lab M3 = 11, M1 và M4 chưa đo → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định.
+**Trạng thái ngày 12/12/2026:** M2 = 0/3 (Lab 26 cũng không đạt) và có lab M3 = 11, M1 và M4 chưa đo → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định.

@@ -18,6 +18,7 @@ Khi làm phần bài chung, bản nháp do Claude Code soạn được coi là x
 - Trong 3 lab gần nhất (Day 23–25, 09–11/12/2026), **0/3 lab** có dấu vết người thứ hai rà trước mốc "xong". Sau mốc đó phải sửa **13 điểm nội dung**, riêng Day 23 là 11.
 - Day 23: chi phí đợt thử **16,5 triệu đồng** vẫn còn nguyên sau lần tự soi theo rubric. Người rà phát hiện cách tính bỏ sót giờ trực; số sửa lại là khoảng **84 triệu đồng**.
 - Day 25: không có điểm sửa nào, nhưng Bài 1–3 được ghi "đã chốt" 4 phút sau bản nháp. Vì vậy không thể kết luận là không có lỗi.
+- Chính bài Lab 26 này cũng vào `main` lúc 11:20 ngày 12/12, trước khi có người rà. Ca này ghi riêng, không cộng vào 3 lab trên. Nó cho thấy chỉ mở pull request là chưa đủ, phải bật bắt buộc duyệt.
 
 Phân tích theo **Mollick** cho thấy việc chọn kết luận đang bị giao luôn cho AI, nên nhóm đưa việc này về cho người. **Chuỗi kiểm soát tin cậy** cho thấy lớp bị thiếu là tính lại độc lập, nên nhóm thêm bảng căn cứ.
 
@@ -62,7 +63,7 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 - **Dùng vào việc gì:** Claude Code đọc đề, trích mốc thời gian và thay đổi từ lịch sử git cùng nhật ký AI của các lab cũ, đề xuất nguyên nhân, soạn nháp toàn bộ dashboard và memo.
 - **Dữ liệu:** không tạo phỏng vấn, log hay kết quả thử. Số chưa có được ghi "Chưa đo". Ngưỡng và mục tiêu là đề xuất.
 - **Kiểm lại:** số trong mục 2 được đối chiếu với commit gốc bằng lệnh git. Việc phân loại "điểm sửa nội dung" do AI đề xuất.
-- **Rà chéo của nhóm (bắt buộc trước khi nộp, theo chính can thiệp A1).** Đào Quang Huy là người soạn nên không tính là người rà:
+- **Rà chéo của nhóm (bắt buộc trước khi nộp, theo chính can thiệp A1).** Bản nháp đã vào `main` trước khi rà, nên đây là rà bù theo hành động của M2. Đào Quang Huy là người soạn nên không tính là người rà:
 
 | Người rà | Phần rà | Kết quả, đã giữ hoặc sửa gì |
 |---|---|---|
