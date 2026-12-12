@@ -9,7 +9,8 @@
 |---:|---|---|---|
 | 1 | Đào Quang Huy | Nhóm trưởng · Điều phối và quyết định | Khóa phạm vi, can thiệp A1, chốt memo, nộp link fork |
 | 2 | Vũ Văn Chủ | Bằng chứng và QA | Kiểm bằng chứng Day 23–25, nguyên nhân A2, chỉ số M1 và M4 |
-| 3 | Vũ Đức Anh | Workflow và đo lường | Rà AS-IS/TO-BE, bàn giao, chỉ số M3 và M5, luật quyết định |
+| 3 | Vũ Đức Anh | Workflow và đo lường | Rà AS-IS/TO-BE, bàn giao, chỉ số M3 và M5 |
+| 4 | Đỗ Hồng Vỹ | Lộ trình và quyết định | Kiểm bằng chứng Day 25, chỉ số M2, lộ trình, luật quyết định, memo khớp dashboard |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
@@ -26,6 +27,12 @@
 - **Điều đã học:** ⚠️ CẦN ĐIỀN
 
 ### VuDucAnh
+
+- **Công việc đã làm:** ⚠️ CẦN ĐIỀN
+- **Minh chứng:** ⚠️ CẦN ĐIỀN
+- **Điều đã học:** ⚠️ CẦN ĐIỀN
+
+### DoHongVy
 
 - **Công việc đã làm:** ⚠️ CẦN ĐIỀN
 - **Minh chứng:** ⚠️ CẦN ĐIỀN

@@ -54,7 +54,7 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 | Việc | Ai | Hạn | Kiểm lại bằng |
 |---|---|---|---|
 | Đo baseline M1, M4 trên 3 lab cũ, 20 nhận định mỗi lab | Vũ Văn Chủ | 19/12/2026 | Bảng 60 dòng có nguồn; Anh kiểm lại ngẫu nhiên 10 dòng |
-| Bật bắt buộc 1 lượt duyệt cho `main`. [Mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) đã soạn ngày 12/12 | Đào Quang Huy | 19/12/2026 | Thử gộp khi chưa duyệt: phải bị chặn |
+| Bật bắt buộc 1 lượt duyệt cho `main`. [Mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) đã soạn ngày 12/12 | Đào Quang Huy | 19/12/2026 | Vỹ thử gộp khi chưa duyệt: phải bị chặn |
 | Lập bảng theo dõi M1–M5 và phút rà | Vũ Đức Anh | 19/12/2026 | Nhập lại số Day 23–25, phải ra đúng 0/3, 11–2–0 và 77 phút |
 | Chạy luồng mới trên 1 lab, họp quyết định lần đầu | Cả nhóm, Huy chủ trì | 13/01/2027 | M2 đạt, M4 = 0 |
 
@@ -68,4 +68,5 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 | Người rà | Phần rà | Kết quả, đã giữ hoặc sửa gì |
 |---|---|---|
 | Vũ Văn Chủ | Mục 2, số 13 điểm sửa, nguyên nhân A2 | ⚠️ CẦN ĐIỀN |
-| Vũ Đức Anh | Workflow, ngưỡng M1–M5, luật quyết định | ⚠️ CẦN ĐIỀN |
+| Vũ Đức Anh | Workflow, bàn giao, ngưỡng M1–M5 | ⚠️ CẦN ĐIỀN |
+| Đỗ Hồng Vỹ | Bằng chứng Day 25, lộ trình, luật quyết định, memo khớp dashboard | ⚠️ CẦN ĐIỀN |

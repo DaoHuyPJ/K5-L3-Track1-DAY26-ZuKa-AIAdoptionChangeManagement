@@ -9,7 +9,7 @@
 | Mục | Nội dung |
 |---|---|
 | Công cụ AI | **Claude Code** (trợ lý chạy trong IDE), chức năng đọc đề, rubric và repo cũ để soạn nháp tài liệu Markdown, slide, bảng tính |
-| Nhóm người dùng | **Sinh viên làm bài lab theo nhóm 2–3 người** ở Track 1, trực tiếp dùng Claude Code để soạn phần bài chung |
+| Nhóm người dùng | **Sinh viên làm bài lab theo nhóm 2–4 người** ở Track 1, trực tiếp dùng Claude Code để soạn phần bài chung |
 | Vai khác | Người rà: thành viên không soạn phần đó. Người chốt: nhóm trưởng. Người nhận đầu ra: giảng viên, trợ giảng chấm bài |
 | Mục tiêu công việc | Bài nhóm đúng đề, mỗi con số có căn cứ, mọi thành viên giải thích được kết luận. "Dùng AI nhiều hơn" không phải mục tiêu |
 | Dữ liệu dùng để chẩn đoán | 3 lab gần nhất có phần làm chung hoặc chốt chung với nhóm: **Day 23, Day 24, Day 25** (09–11/12/2026). Nguồn: lịch sử git, `AI_SUPPORT_LOG.md`, `TASK.md`, hướng dẫn bàn giao |
@@ -41,13 +41,13 @@
 |---|---|---|---:|---:|---|
 | Day 23 | 09/12, 11:08 | 13:04 | 116 phút | **11** = 2 do tự soi + 9 do người rà | Commit [`ef741f1`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [`bf1032b`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/bf1032b), [`9a5fab5`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5) và nhật ký AI |
 | Day 24 | 10/12, 10:00 | 11:17 | 77 phút | **2** = thời gian thử 6 → 3 tháng; viết lại luật xử lý | Commit [`2b2ab4f`](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/2b2ab4f), [`ecedf5b`](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/ecedf5b) |
-| Day 25 | 11/12, 18:24 | 18:47 | 23 phút | **0** | Repo nhóm Day 25, commit `b99d838` → `6b46cdd` |
+| Day 25 | 11/12, 18:24 | 18:47 | 23 phút | **0** | Commit [`b99d838`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [`b94c47e`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b94c47e), [`6b46cdd`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/6b46cdd) |
 
 **Ca rõ nhất, Day 23.** Bản nháp ghi lỗ tối đa của đợt thử là **16,5 triệu đồng**. Số này đã được đối chiếu giữa slide và bảng lộ trình, rồi còn nguyên sau lần tự soi theo rubric lúc 11:15. Người rà chỉ ra nó chỉ tính phút duyệt, trong khi chính bài đó bố trí 2 người trực 17 giờ mỗi ngày. Sau khi giảm còn 1 người mỗi ca và tính theo giờ trực, số đúng là khoảng **84 triệu đồng**, gấp hơn 5 lần. Con số này nằm ngay trong ô kết luận của slide xin duyệt.
 
 **Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35.
 
-**Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi hai người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; nếu chỉ tính M2 thì là 0/4.
+**Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi những người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; nếu chỉ tính M2 thì là 0/4.
 
 **Hạn chế của bằng chứng**
 
@@ -175,7 +175,7 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 | Ngưỡng hành động | < 90%: sửa. < 80%: dừng giao số liệu cho AI | < 100% | > 2 ở bất kỳ lab nào | ≥ 1 | > 120 phút |
 | **Dữ liệu đo** | Bảng căn cứ. Rút ngẫu nhiên 20 dòng mỗi lab, dưới 20 thì lấy hết | Thời điểm duyệt pull request so với thời điểm gộp | Commit và góp ý sau mốc "xong" | Kiểm lại trong 48 giờ sau nộp và nhận xét của người chấm | Thời gian commit |
 | Tần suất | Mỗi lab | Mỗi lab | Mỗi lab | Mỗi lab | Mỗi lab |
-| **Owner** | Vũ Văn Chủ | Đào Quang Huy | Vũ Đức Anh | Vũ Văn Chủ | Vũ Đức Anh |
+| **Owner** | Vũ Văn Chủ | Đỗ Hồng Vỹ | Vũ Đức Anh | Vũ Văn Chủ | Vũ Đức Anh |
 | **Hành động khi xấu** | Phân loại lỗi; loại chiếm nhiều nhất thì chuyển về người tự làm ở lab sau | Không gộp vào `main`; rà bù trước khi nộp, thiếu người thì dùng thành viên thứ ba | Xem lại góp ý nào lẽ ra phải bắt ở W2, thêm vào danh sách kiểm của người rà | Sửa và báo người chấm nếu còn hạn; ngừng dùng AI cho loại số đó | Cắt phần phải rà còn kết luận và số trọng yếu; chia nháp nhỏ hơn |
 
 **Đọc chỉ số cho đúng**
@@ -192,9 +192,9 @@ Ngày 0 là **14/12/2026**. Nếu lab của khóa học kết thúc sớm, dùng
 
 | Mốc | Việc phải xong | Phụ trách | Dữ liệu xem | Điều kiện qua | Không qua thì |
 |---|---|---|---|---|---|
-| **Ngày 30** · 13/01/2027 | Đo baseline M1, M4 (trước 19/12). Có mẫu bảng căn cứ và mẫu pull request; bật bắt buộc 1 lượt duyệt. Thử luồng mới trên 1 lab | Chủ: baseline. Huy: [mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) (đã soạn 12/12), quyền nhánh. Anh: bảng theo dõi | 60 nhận định baseline; 1 lab thử | Đủ baseline; lab thử có M2 đạt và M4 = 0 | Chưa mở rộng; sửa mẫu hoặc bước bị bỏ qua rồi thử lại 1 lab |
-| **Ngày 60** · 12/02/2027 | Chạy luồng mới trên tổng cộng ít nhất 3 lab, tránh xếp việc đúng dịp Tết. Ghi phút rà và loại lỗi | Huy: điều phối. Chủ: kiểm mẫu. Anh: tổng hợp số | M1–M5 của ít nhất 3 lab, khoảng 60 nhận định | M1 ≥ 90%, M2 = 100%, M4 = 0 | Theo luật ở mục 9; dưới 3 lab thì gia hạn, chưa kết luận |
-| **Ngày 90** · 14/03/2027 | So trước và sau; chốt người giữ bảng căn cứ; quyết định dùng làm quy ước cố định | Huy quyết định, Chủ và Anh cùng xác nhận | M1–M5 của kỳ ngày 60–90, so với baseline | Cả 5 chỉ số đạt target, trên ít nhất 3 lab của kỳ này | Giữ ở mức thử và sửa, hoặc dừng theo mục 9 |
+| **Ngày 30** · 13/01/2027 | Đo baseline M1, M4 (trước 19/12). Có mẫu bảng căn cứ và mẫu pull request; bật bắt buộc 1 lượt duyệt. Thử luồng mới trên 1 lab | Chủ: baseline. Huy: [mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) (đã soạn 12/12), quyền nhánh. Anh: bảng theo dõi. Vỹ: kiểm M2 | 60 nhận định baseline; 1 lab thử | Đủ baseline; lab thử có M2 đạt và M4 = 0 | Chưa mở rộng; sửa mẫu hoặc bước bị bỏ qua rồi thử lại 1 lab |
+| **Ngày 60** · 12/02/2027 | Chạy luồng mới trên tổng cộng ít nhất 3 lab, tránh xếp việc đúng dịp Tết. Ghi phút rà và loại lỗi | Huy: điều phối. Chủ: kiểm mẫu. Anh: tổng hợp số. Vỹ: kiểm M2, đối chiếu luật ở mục 9 | M1–M5 của ít nhất 3 lab, khoảng 60 nhận định | M1 ≥ 90%, M2 = 100%, M4 = 0 | Theo luật ở mục 9; dưới 3 lab thì gia hạn, chưa kết luận |
+| **Ngày 90** · 14/03/2027 | So trước và sau; chốt người giữ bảng căn cứ; quyết định dùng làm quy ước cố định | Huy quyết định, Chủ, Anh và Vỹ cùng xác nhận | M1–M5 của kỳ ngày 60–90, so với baseline | Cả 5 chỉ số đạt target, trên ít nhất 3 lab của kỳ này | Giữ ở mức thử và sửa, hoặc dừng theo mục 9 |
 
 ## 9. Luật quyết định
 
