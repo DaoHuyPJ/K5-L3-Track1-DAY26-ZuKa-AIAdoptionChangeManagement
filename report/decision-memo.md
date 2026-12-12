@@ -39,14 +39,14 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 | M2 · Lab được rà chéo trước mốc "xong" | 0/3 | 100% |
 | M3 · Điểm sửa nội dung sau mốc "xong" | 11 – 2 – 0 | ≤ 2 ở mọi lab |
 | M4 · Lỗi trọng yếu lọt vào bản nộp | Chưa đo | 0 |
-| M5 · Thời gian từ nháp đủ phần đến bản cuối | Trung vị 77 phút | ≤ 120 phút |
+| M5 · Thời gian từ nháp đủ phần đến bản cuối | Trung vị 77 phút | Trung vị ≤ 120 phút |
 
 **Không chọn Tiếp tục** vì M2 và M3 chưa đạt, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 23 phút nhưng không có dấu vết rà trước.
 
 **Nhóm sẽ đổi quyết định khi:**
 
 - **Sang Dừng:** có nội dung bịa trình bày như thật, lộ dữ liệu cá nhân, hoặc M4 ≥ 1 ở 2 lab trong cùng kỳ. Khi đó người tự viết, và chỉ thử lại sau khi sửa kiểm soát.
-- **Sang Dừng một phần:** M1 < 80% trên ít nhất 60 nhận định. Khi đó AI chỉ soạn chữ, người tính mọi số.
+- **Sang Dừng một phần:** M1 < 80% trên ít nhất 60 nhận định, xét ngày 12/02/2027 và 14/03/2027. Khi đó AI chỉ soạn chữ, người tính mọi số.
 - **Sang Tiếp tục thử:** cả 5 chỉ số đạt mục tiêu trên ít nhất 3 lab, xét ngày 12/02/2027. Chỉ áp dụng cố định nếu ngày 14/03/2027 vẫn đạt.
 
 ## 5. Việc tiếp theo
@@ -64,10 +64,11 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 - **Dữ liệu:** không tạo phỏng vấn, log hay kết quả thử. Số chưa có được ghi "Chưa đo". Ngưỡng và mục tiêu là đề xuất.
 - **Kiểm lại:** số trong mục 2 được đối chiếu với commit gốc bằng lệnh git. Việc phân loại "điểm sửa nội dung" do AI đề xuất.
 - **Phần Vũ Đức Anh, có AI hỗ trợ:** dùng Codex đọc mục 6–7, mô phỏng W1–W3 trên giấy với chính Lab 26, rà các nhánh thiếu người/thiếu nguồn và lập bảng theo dõi. Đối chiếu từng sửa đổi với bảng bàn giao và mục 9; dùng Python tính lại trung vị 116, 77, 23 và các tổng baseline. Đây là rà tài liệu có AI hỗ trợ, chưa phải pilot hay xác nhận duyệt độc lập của một người; không suy đoán trải nghiệm cá nhân hoặc phút rà chưa có log.
+- **Phần Đỗ Hồng Vỹ, có AI hỗ trợ:** dùng Antigravity (Gemini) truy xuất lịch sử commit và diff Day 25 qua GitHub API, chạy thử 3 ca giả định của mục 9 và đối chiếu từng số liệu giữa memo với dashboard. Vỹ trực tiếp xác nhận thực tế ngoài GitHub của Day 25 (chưa đọc/góp ý trước 18:28 → giữ 0/3), xác nhận nhận phần việc M2/hạn 19/12 và kiểm lại toàn bộ sửa đổi; chưa thay thế lượt duyệt độc lập trên pull request.
 - **Rà chéo của nhóm (bắt buộc trước khi nộp, theo chính can thiệp A1).** Bản nháp đã vào `main` trước khi rà, nên đây là rà bù theo hành động của M2. Đào Quang Huy là người soạn nên không tính là người rà:
 
 | Người rà | Phần rà | Kết quả, đã giữ hoặc sửa gì |
 |---|---|---|
 | Vũ Văn Chủ | Mục 2, số 13 điểm sửa, nguyên nhân A2 | ⚠️ CẦN ĐIỀN |
 | Vũ Đức Anh | Workflow, bàn giao, ngưỡng M1–M5 | Đã rà tài liệu với Codex: mô phỏng W1–W3 trên giấy bằng Lab 26, kiểm từng owner/ngưỡng và tính lại trung vị bằng Python, được 77 phút; giữ target M1–M5 và tạm giữ hạn phản hồi 60 phút, sửa 45 phút để thử. Đã sửa B1 ghi tên người dự phòng, B2 có lượt rà lại 30 phút, B3 chỉ dùng bản đã duyệt; làm rõ mẫu M1 và lập [bảng theo dõi](metric-tracker.md), chi tiết tại [biên bản rà](review-vuducanh.md); chưa thay cho người thật duyệt pull request. |
-| Đỗ Hồng Vỹ | Bằng chứng Day 25, lộ trình, luật quyết định, memo khớp dashboard | ⚠️ CẦN ĐIỀN |
+| Đỗ Hồng Vỹ | Bằng chứng Day 25, lộ trình, luật quyết định, memo khớp dashboard | Đã kiểm bằng chứng Day 25, mục 8–9 và đối chiếu memo–dashboard bằng cách đọc diff `b99d838...6b46cdd` (cùng commit cuối `1e1d87a`), xác nhận không có góp ý ngoài GitHub trước 18:28 và thử 3 ca giả định (khớp 3/3). Giữ M2 = 0/3, 0 điểm sửa nội dung Day 25, trung vị 77 phút, quyết định SỬA và nhận phần việc M2/hạn 19/12. Đã sửa điều kiện qua Ngày 60 đủ 5 chỉ số, vá lỗ hổng biên `M4 ≥ 1` và trung vị M5 ở mục 9 dòng 3, ghi rõ mốc Tết 06/02/2027 và đồng bộ M5 ở memo; đề nghị bổ sung cột MSSV vào `TEAM.md` theo `SUBMISSION.md`, chi tiết tại [biên bản rà](review-dohongvy.md); chưa thay cho lượt duyệt pull request. |

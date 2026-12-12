@@ -45,7 +45,7 @@
 
 **Ca rõ nhất, Day 23.** Bản nháp ghi lỗ tối đa của đợt thử là **16,5 triệu đồng**. Số này đã được đối chiếu giữa slide và bảng lộ trình, rồi còn nguyên sau lần tự soi theo rubric lúc 11:15. Người rà chỉ ra nó chỉ tính phút duyệt, trong khi chính bài đó bố trí 2 người trực 17 giờ mỗi ngày. Sau khi giảm còn 1 người mỗi ca và tính theo giờ trực, số đúng là khoảng **84 triệu đồng**, gấp hơn 5 lần. Con số này nằm ngay trong ô kết luận của slide xin duyệt.
 
-**Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35.
+**Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35. Trưởng nhóm Day 25 xác nhận trước 18:28 chưa có góp ý ngoài GitHub và diff `report/team/` đến bản cuối có 0 điểm sửa nội dung (commit cuối trên `main` là [`1e1d87a`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) lúc 18:51, khoảng cách 27 phút, chỉ chỉnh câu chữ `TASK.md`/`TEAM.md`; giữ mốc 23 phút theo `6b46cdd` khi xong checklist, cả hai mốc đều cho trung vị M5 = 77 phút).
 
 **Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi những người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; nếu chỉ tính M2 thì là 0/4.
 
@@ -193,12 +193,12 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 
 ## 8. Lộ trình 30–60–90 ngày
 
-Ngày 0 là **14/12/2026**. Nếu lab của khóa học kết thúc sớm, dùng các bài nhóm khác có cùng định nghĩa ca.
+Ngày 0 là **14/12/2026**. Nếu lab của khóa học kết thúc sớm, dùng các bài nhóm khác có cùng định nghĩa ca (có dùng Claude Code và ít nhất 2 người làm hoặc chốt chung).
 
 | Mốc | Việc phải xong | Phụ trách | Dữ liệu xem | Điều kiện qua | Không qua thì |
 |---|---|---|---|---|---|
-| **Ngày 30** · 13/01/2027 | Đo baseline M1, M4 (trước 19/12). Có mẫu bảng căn cứ và mẫu pull request; bật bắt buộc 1 lượt duyệt. Thử luồng mới trên 1 lab | Chủ: baseline. Huy: [mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) (đã soạn 12/12), quyền nhánh. Anh: bảng theo dõi. Vỹ: kiểm M2 | 60 nhận định baseline; 1 lab thử | Đủ baseline; lab thử có M2 đạt và M4 = 0 | Chưa mở rộng; sửa mẫu hoặc bước bị bỏ qua rồi thử lại 1 lab |
-| **Ngày 60** · 12/02/2027 | Chạy luồng mới trên tổng cộng ít nhất 3 lab, tránh xếp việc đúng dịp Tết. Ghi phút rà và loại lỗi | Huy: điều phối. Chủ: kiểm mẫu. Anh: tổng hợp số. Vỹ: kiểm M2, đối chiếu luật ở mục 9 | M1–M5 của ít nhất 3 lab, khoảng 60 nhận định | M1 ≥ 90%, M2 = 100%, M4 = 0 | Theo luật ở mục 9; dưới 3 lab thì gia hạn, chưa kết luận |
+| **Ngày 30** · 13/01/2027 | Đo baseline M1, M4 (trước 19/12). Có mẫu bảng căn cứ và mẫu pull request; bật bắt buộc 1 lượt duyệt. Thử luồng mới trên 1 lab | Chủ: baseline. Huy: [mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) (đã soạn 12/12), quyền nhánh. Anh: [bảng theo dõi](metric-tracker.md) (đã lập 12/12). Vỹ: thử gộp PR chưa duyệt trước 19/12, kiểm M2 | 60 nhận định baseline; 1 lab thử | Đủ baseline; lab thử có M2 đạt và M4 = 0 | Chưa mở rộng; sửa mẫu hoặc bước bị bỏ qua rồi thử lại 1 lab |
+| **Ngày 60** · 12/02/2027 | Chạy luồng mới trên tổng cộng ít nhất 3 lab, ưu tiên chốt trước kỳ nghỉ Tết Nguyên Đán (06/02/2027) hoặc dời mốc họp sang tuần sau Tết nếu chưa đủ mẫu. Ghi phút rà và loại lỗi | Huy: điều phối. Chủ: kiểm mẫu. Anh: tổng hợp số. Vỹ: kiểm M2, đối chiếu luật ở mục 9 | M1–M5 của ít nhất 3 lab, khoảng 60 nhận định | Cả 5 chỉ số đạt target trên ít nhất 3 lab (M1 ≥ 90%, M2 = 100%, M3 ≤ 2 ở mọi lab, M4 = 0, trung vị M5 ≤ 120 phút) | Theo luật ở mục 9; dưới 3 lab thì gia hạn, chưa kết luận |
 | **Ngày 90** · 14/03/2027 | So trước và sau; chốt người giữ bảng căn cứ; quyết định dùng làm quy ước cố định | Huy quyết định, Chủ, Anh và Vỹ cùng xác nhận | M1–M5 của kỳ ngày 60–90, so với baseline | Cả 5 chỉ số đạt target, trên ít nhất 3 lab của kỳ này | Giữ ở mức thử và sửa, hoặc dừng theo mục 9 |
 
 ## 9. Luật quyết định
@@ -209,10 +209,10 @@ Xét từ trên xuống, dừng ở dòng đầu tiên khớp. **Chất lượng
 |---:|---|---|---|---|---|---|
 | 1 | **DỪNG ngay** | Có số liệu, phỏng vấn hoặc trích dẫn bịa trình bày như thật; hoặc lộ dữ liệu cá nhân; hoặc M4 ≥ 1 ở 2 lab trong cùng kỳ | Ngay khi phát hiện | Ngừng dùng Claude Code cho phần bài chung, người tự viết; gỡ nội dung sai, báo giảng viên | Huy dừng, Chủ tìm nguyên nhân | Chỉ thử lại sau khi sửa kiểm soát và qua 1 lab thử có M4 = 0 |
 | 2 | **DỪNG một phần** | M1 < 80% trên ít nhất 60 nhận định | Ngày 60, ngày 90 | Claude Code chỉ còn soạn chữ; mọi số do người tính | Chủ | Đo lại M1 sau 2 lab |
-| 3 | **SỬA** | M4 = 1 ở một lab; hoặc M1 từ 80% đến dưới 90%; hoặc M2 < 100%; hoặc có lab M3 > 2; hoặc M5 > 120 phút; hoặc chưa đủ mẫu | Sau mỗi lab và ở mỗi mốc | Làm theo dòng "Hành động khi xấu" của chỉ số đó | Owner của chỉ số | Lab kế tiếp |
+| 3 | **SỬA** | M4 ≥ 1 ở một lab; hoặc M1 < 90% chưa kích hoạt dòng 2; hoặc M2 < 100%; hoặc có lab M3 > 2; hoặc trung vị M5 > 120 phút; hoặc chưa đủ mẫu | Sau mỗi lab và ở mỗi mốc | Làm theo dòng "Hành động khi xấu" của chỉ số đó | Owner của chỉ số | Lab kế tiếp |
 | 4 | **TIẾP TỤC thử** | Cả 5 chỉ số đạt target, trên ít nhất 3 lab | Ngày 60 | Giữ nguyên luồng, chạy kỳ thứ hai | Huy | Ngày 90 |
 | 5 | **Áp dụng cố định** | Dòng 4 đạt ở hai kỳ liên tiếp, có người giữ bảng căn cứ | Ngày 90 | Đưa vào quy ước nhóm cho mọi bài sau | Huy, cả nhóm xác nhận | Kiểm mẫu mỗi tháng |
 
 **Khi chỉ số trái chiều:** nhanh hơn (M5 giảm) mà phải sửa nhiều hơn (M3 tăng) hoặc còn lỗi lọt (M4 ≥ 1) thì chọn **SỬA** hoặc **DỪNG**, không tiếp tục. Chậm hơn baseline 77 phút nhưng M1, M2, M4 đạt và M5 không quá 120 phút thì chấp nhận.
 
-**Trạng thái ngày 12/12/2026:** M2 = 0/3 (Lab 26 cũng không đạt) và có lab M3 = 11, M1 và M4 chưa đo → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định.
+**Trạng thái ngày 12/12/2026:** M2 = 0/3 (Lab 26 cũng không đạt) và có lab M3 = 11, M1 và M4 chưa đo → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định. [Biên bản rà Day 25, lộ trình và luật quyết định của Vỹ](review-dohongvy.md).
