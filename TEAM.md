@@ -22,9 +22,9 @@
 
 ### VuVanChu-2A202603873
 
-- **Công việc đã làm:** ⚠️ CẦN ĐIỀN
-- **Minh chứng:** ⚠️ CẦN ĐIỀN
-- **Điều đã học:** ⚠️ CẦN ĐIỀN
+- **Công việc đã làm:** Ngày 12/12/2026, yêu cầu Codex rà bằng chứng Day 23–24, tính lại chi phí trực và đối chiếu nguyên nhân A2. Phát hiện số đếm M3 còn cần làm rõ bốn thay đổi bảng điểm; việc rà có AI hỗ trợ, chưa thay cho Chủ trực tiếp xác nhận và duyệt PR.
+- **Minh chứng:** [Biên bản rà và nguồn gốc](report/review-vuvanchu.md), [dashboard mục 2 và 5](report/dashboard-v2.md), [kết quả trong memo](report/decision-memo.md#sử-dụng-ai).
+- **Điều đã học:** Số khớp giữa các tệp vẫn có thể sai nếu cùng bỏ sót giờ trực; tính lại từ giả định cho thấy chi phí Day 23 khoảng 84 triệu đồng. Khi đếm điểm sửa phải xác định đơn vị và kiểm tra trùng lặp, nhất là bốn thay đổi bảng điểm ghi riêng trong nhật ký.
 
 ### VuDucAnh-2A202603714
 
