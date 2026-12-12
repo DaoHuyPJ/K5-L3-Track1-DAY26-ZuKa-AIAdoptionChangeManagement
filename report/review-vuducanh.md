@@ -1,5 +1,7 @@
 # Kết quả rà của Vũ Đức Anh · Workflow và đo lường
 
+> **Cập nhật M3, 12/12/2026:** M3 hiện hành là **15–2–0**, tổng 17; số 11–2–0 và tổng 13 bên dưới là số lúc rà. M2 vẫn là 0/3.
+
 > **Đính chính M5, 12/12/2026:** Day 23 còn commit cuối `8b74895` lúc 13:04:25, nên M5 là 116 phút (6.949 giây), không phải 115. Baseline hiện hành là **116–77–27 phút**, trung vị vẫn **77 phút**. Nội dung bên dưới giữ nguyên như lúc rà.
 
 **Ngày:** 12/12/2026 · **Phạm vi:** dashboard mục 6–7, việc được giao ở memo mục 5. Codex hỗ trợ rà và tính toán; không ghi nhận đây là pilot hoặc người thật đã duyệt độc lập. Các sửa đổi nằm trên `huy/ra-cheo-lab26`.

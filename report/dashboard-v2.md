@@ -2,7 +2,7 @@
 
 > **Quyết định hiện tại: SỬA.** Giữ Claude Code để soạn nháp, nhưng không bản nháp nào được coi là bản chốt khi chưa có người thứ hai rà. Đây là đề xuất có điều kiện: luồng mới chưa chạy thử. Bản tóm tắt cho người quyết định: [decision-memo.md](decision-memo.md).
 
-> **Bằng chứng cần đối chiếu trước khi chốt:** Chủ xác nhận đã góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính; Day 25 chưa khớp với xác nhận trước đó của Vỹ. Các số M2 = 0/3 và M3 = 11–2–0 bên dưới là số theo hồ sơ trước lượt rà này, chưa được xác nhận cuối cùng. Cần đối chiếu thời điểm và quy tắc đếm theo [biên bản rà](review-vuvanchu.md); chưa suy ra M2 cuối từ các lời xác nhận chưa khớp.
+> **Chốt M2 và M3 sau lượt rà của Chủ, 12/12/2026:** nhóm trưởng chốt **M2 = 0/3** và **M3 = 15–2–0**. M2 chỉ tính lượt rà có dấu vết trước mốc "xong". Chủ cho biết có góp ý trực tiếp ngoài Git ở Day 23 và Day 25 nhưng không nhớ nội dung hay thời điểm; Vỹ cho biết Day 25 không có. Hai lời kể chưa khớp và không kiểm chứng được, nên ghi lại ở đây chứ không tính vào M2. M3 của Day 23 sửa từ 11 thành 15 vì lần đếm đầu bỏ sót 4 thay đổi bảng điểm. Xem [biên bản rà của Chủ](review-vuvanchu.md).
 
 > **M1/M4, kiểm hồi cứu 12/12:** Đã rà thử 20 mục mỗi lab và một phần số trọng yếu. Chủ cho biết không có bản AI nguyên trạng; M1 chính thức chưa đo và M4 chưa chốt. Xem [tổng hợp và giới hạn](baseline-m1-m4-vuvanchu.md).
 
@@ -30,7 +30,7 @@
 
 ### Triệu chứng
 
-**Ở bước cuối của W1, nhóm đưa bản nháp do Claude Code soạn lên nhánh chính như bản đã xong, rồi mới phát hiện lỗi nội dung ở W3.** Trong cả 3 lab, lịch sử Git không có dấu vết người thứ hai rà trước mốc đó; việc trao đổi ngoài Git cần đối chiếu. Số đếm cũ sau mốc đó là 13 điểm: Day 23 có 11, Day 24 có 2, Day 25 có 0; số Day 23 và tổng 13 đang chờ kiểm lại đơn vị đếm.
+**Ở bước cuối của W1, nhóm đưa bản nháp do Claude Code soạn lên nhánh chính như bản đã xong, rồi mới phát hiện lỗi nội dung ở W3.** Trong cả 3 lab, không có dấu vết người thứ hai rà trước mốc đó (0/3). Sau mốc đó có 17 điểm nội dung phải sửa: Day 23 có 15, Day 24 có 2, Day 25 có 0.
 
 **Đơn vị quan sát:** một ca là một bài lab có phần làm chung hoặc chốt chung giữa ít nhất 2 người và có dùng Claude Code.
 
@@ -43,7 +43,7 @@
 
 | Lab | Nháp đủ phần | Bản cuối | Khoảng cách | Điểm sửa nội dung sau mốc "xong" | Căn cứ |
 |---|---|---|---:|---:|---|
-| Day 23 | 09/12, 11:08:36 | 13:04:25 | **116 phút** (115,82 trước làm tròn) | **11 sơ bộ** = 2 nhóm tự soi + 9 góp ý; chờ đối chiếu thay đổi bảng điểm | Commit [`ef741f1`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [`bf1032b`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/bf1032b), [`9a5fab5`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5), [`8b74895`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/8b74895) và nhật ký AI |
+| Day 23 | 09/12, 11:08:36 | 13:04:25 | **116 phút** (115,82 trước làm tròn) | **15** = 2 do tự soi + 9 góp ý của người rà + 4 thay đổi bảng điểm được nhận | Commit [`ef741f1`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [`bf1032b`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/bf1032b), [`9a5fab5`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5), [`8b74895`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/8b74895) và nhật ký AI |
 | Day 24 | 10/12, 10:00:27 | 11:17:10 | **77 phút** (76,72 trước làm tròn) | **2** = thời gian thử 6 → 3 tháng; viết lại luật xử lý | Commit [`2b2ab4f`](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/2b2ab4f), [`ecedf5b`](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/ecedf5b) |
 | Day 25 | 11/12, 18:24:36 | 18:51:17 | **27 phút** (26,68 trước làm tròn) | **0** | Commit [`b99d838`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [`b94c47e`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b94c47e), [`1e1d87a`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) |
 
@@ -51,14 +51,14 @@
 
 **Ca rõ nhất, Day 23.** Bản nháp ghi lỗ tối đa của đợt thử là **16,5 triệu đồng**. Số này đã được đối chiếu giữa slide và bảng lộ trình, rồi còn nguyên sau lần tự soi theo rubric lúc 11:15. Người rà chỉ ra nó chỉ tính phút duyệt, trong khi chính bài đó bố trí 2 người trực 17 giờ mỗi ngày. Sau khi giảm còn 1 người mỗi ca và tính theo giờ trực, số đúng là khoảng **84 triệu đồng**, gấp hơn 5 lần. Con số này nằm ngay trong ô kết luận của slide xin duyệt.
 
-**Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35. Trưởng nhóm Day 25 từng xác nhận trước 18:28 chưa có góp ý ngoài GitHub của Vỹ hoặc Chủ; thông tin này đang được đối chiếu với lời Chủ. Mốc M2 là nháp đủ phần lên `main` lúc **18:24:36**, sớm hơn mốc ghi "đã chốt"; góp ý trước 18:28 chưa đủ chứng minh xảy ra trước mốc M2. Diff `report/team/` đến bản cuối có 0 điểm sửa nội dung. Commit cuối trên `main` là [`1e1d87a`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) lúc 18:51:17, chỉ chỉnh câu chữ `TASK.md`/`TEAM.md`; M5 vẫn tính thời gian hoàn thiện hồ sơ nên dùng **27 phút**, không loại commit này vì ít thay đổi nội dung.
+**Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35. Trưởng nhóm Day 25 từng xác nhận trước 18:28 chưa có góp ý ngoài GitHub của Vỹ hoặc Chủ; Chủ lại nhớ là có trao đổi trực tiếp, nhưng không nhớ nội dung và thời điểm. Mốc M2 là nháp đủ phần lên `main` lúc **18:24:36**, sớm hơn mốc ghi "đã chốt"; góp ý trước 18:28 chưa đủ chứng minh xảy ra trước mốc M2. Diff `report/team/` đến bản cuối có 0 điểm sửa nội dung. Commit cuối trên `main` là [`1e1d87a`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) lúc 18:51:17, chỉ chỉnh câu chữ `TASK.md`/`TEAM.md`; M5 vẫn tính thời gian hoàn thiện hồ sơ nên dùng **27 phút**, không loại commit này vì ít thay đổi nội dung.
 
-**Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi những người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; M2 của bốn lab cũng chưa thể chốt khi ba lab cũ còn cần đối chiếu.
+**Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi những người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; nếu chỉ tính M2 thì là 0/4.
 
 **Hạn chế của bằng chứng**
 
 - Chỉ có 3 ca, cùng một người soạn chính. Không suy ra cho các nhóm khác.
-- Git không ghi trao đổi miệng hay tin nhắn. "0/3" nghĩa là không có dấu vết, không phải chắc chắn không ai rà.
+- Git không ghi trao đổi miệng hay tin nhắn. "0/3" nghĩa là không có dấu vết, không phải chắc chắn không ai rà. Riêng Day 23 và Day 25, Chủ cho biết có trao đổi trực tiếp nhưng không xác định được nội dung và thời điểm.
 - Số điểm sửa ở Day 23 do nhật ký tự khai. Ca này có người rà kỹ, nên số lỗi cao một phần vì tìm kỹ hơn.
 - Bản nháp Day 25 vẫn chờ điểm cá nhân của hai thành viên ở Bài 4. Nhóm vẫn tính là đủ phần vì phần còn thiếu không phải nội dung do AI soạn.
 - Day 20 là ca ngược: lab kéo dài nhiều ngày, hai người tự gắn riêng 30 nhãn và rà các chân dung trước bản cuối. Vì vậy vấn đề nằm ở cách tổ chức, không phải lúc nào dùng Claude Code cũng xảy ra.
@@ -178,7 +178,7 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 |---|---|---|---|---|---|
 | **Cấp** | **Sản phẩm** (đầu ra AI thô) | **Workflow** | **Workflow** | **Workflow** (đầu ra đã qua người kiểm) | **Workflow** |
 | Công thức, đơn vị | Số nhận định đúng và truy được căn cứ ÷ số nhận định được rút mẫu, % | Số lab có ít nhất 1 người không soạn duyệt, có dấu vết, trước mốc "xong" ÷ số lab trong kỳ | Số điểm sửa nội dung, đếm theo từng lab | Số lỗi ở số trọng yếu tìm thấy sau khi nộp, đếm theo từng lab | Chênh lệch `committer.date` giữa hai commit, tính theo giây rồi đổi ra phút; dùng trung vị và làm tròn đến phút gần nhất khi hiển thị |
-| **Baseline** | **Chưa đo.** Đo ngược trên nháp gốc Day 23 (`ef741f1`), Day 24 (`2b2ab4f`), Day 25 (`b99d838`), 20 nhận định mỗi lab, xong trước 19/12/2026 | **Chờ đối chiếu** · Hồ sơ Git cũ 0/3, có xác nhận ngoài Git cần kiểm thời điểm | **11 – 2 – 0** (tổng cũ 13) · Day 23 chờ kiểm lại cách đếm | **Chưa đo.** Đo ngược trên bản cuối của 3 lab trên, trước 19/12/2026 | **116 – 77 – 27 phút** (trung vị hiển thị 77, 3 lab) · Đã đối chiếu commit gốc |
+| **Baseline** | **Chưa đo.** Đo ngược trên nháp gốc Day 23 (`ef741f1`), Day 24 (`2b2ab4f`), Day 25 (`b99d838`), 20 nhận định mỗi lab, xong trước 19/12/2026 | **0/3 lab** · Đã đo theo dấu vết, 09–11/12/2026 | **15 – 2 – 0** (trung vị 2, tổng 17, 3 lab) · Đã đo | **Chưa đo.** Đo ngược trên bản cuối của 3 lab trên, trước 19/12/2026 | **116 – 77 – 27 phút** (trung vị hiển thị 77, 3 lab) · Đã đối chiếu commit gốc |
 | **Target** | ≥ 90% | 100% | ≤ 2 ở mọi lab | 0 | Trung vị ≤ 120 phút |
 | Ngưỡng hành động | < 90%: sửa. < 80% trên ít nhất 60 nhận định: dừng giao số liệu cho AI theo mục 9; dưới 60 nhận định thì chưa đủ mẫu để đổi quyết định theo ngưỡng này | < 100% | > 2 ở bất kỳ lab nào | ≥ 1 | Trung vị > 120 phút |
 | **Dữ liệu đo** | Rút ngẫu nhiên 20 nhận định từ nháp AI gốc đã lưu, dưới 20 thì lấy hết; đối chiếu bảng căn cứ và nguồn, tính cả nhận định thiếu nguồn là không đạt | Người duyệt, commit được duyệt và thời điểm duyệt pull request so với lần đầu nháp đủ phần vào `main` | Commit và góp ý sau mốc "xong" | Kiểm lại trong 48 giờ sau nộp và nhận xét của người chấm; baseline lab cũ là kiểm hồi cứu bản cuối, ghi riêng ngày kiểm | Thời gian commit nháp đủ phần đầu tiên và bản cuối; cùng múi giờ UTC+7 |
@@ -188,7 +188,7 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 
 **Đọc chỉ số cho đúng**
 
-- M3 chỉ có nghĩa khi M2 đạt. Day 25 có M3 = 0 nhưng bằng chứng rà trước còn phải đối chiếu, nên chưa được coi là chất lượng tốt.
+- M3 chỉ có nghĩa khi M2 đạt. Day 25 có M3 = 0 nhưng M2 không đạt, nên không được coi là chất lượng tốt.
 - Lỗi người rà bắt được *trước* mốc "xong" ghi riêng, không tính vào M3. Bắt được nhiều là luồng đang hoạt động.
 - M1 đo AI thô, M4 đo bài đã qua người. M1 thấp mà M4 = 0 nghĩa là người đang gánh lỗi cho AI.
 - M5 là thời gian trôi qua, không phải công sức. Khi thử sẽ ghi thêm phút rà thật.
@@ -221,4 +221,4 @@ Xét từ trên xuống, dừng ở dòng đầu tiên khớp. **Chất lượng
 
 **Khi chỉ số trái chiều:** nhanh hơn (M5 giảm) mà phải sửa nhiều hơn (M3 tăng) hoặc còn lỗi lọt (M4 ≥ 1) thì chọn **SỬA** hoặc **DỪNG**, không tiếp tục. Chậm hơn baseline 77 phút nhưng M1, M2, M4 đạt và M5 không quá 120 phút thì chấp nhận.
 
-**Trạng thái ngày 12/12/2026:** M2 và M3 cần đối chiếu lại, M1 và M4 chưa đo; bằng chứng chưa đủ → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định. [Biên bản rà Day 25, lộ trình và luật quyết định của Vỹ](review-dohongvy.md).
+**Trạng thái ngày 12/12/2026:** M2 = 0/3 (Lab 26 cũng không đạt), có lab M3 = 15, M1 và M4 chưa đo → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định. [Biên bản rà Day 25, lộ trình và luật quyết định của Vỹ](review-dohongvy.md).

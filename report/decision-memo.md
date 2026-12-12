@@ -2,7 +2,7 @@
 
 **Ngày:** 12/12/2026 · **Người quyết định:** Đào Quang Huy (nhóm trưởng) · **Chi tiết:** [Dashboard v2](dashboard-v2.md)
 
-> **Cần đối chiếu trước khi chốt:** Chủ xác nhận đã góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính; thông tin Day 25 chưa khớp xác nhận của Vỹ. M2 = 0/3 dưới đây là số theo dấu vết Git cũ, chưa phải kết luận cuối về rà thực tế. M3 Day 23 = 11 và tổng 13 cũng đang chờ làm rõ cách đếm bốn thay đổi bảng điểm; xem [biên bản rà](review-vuvanchu.md).
+> **Chốt sau lượt rà của Chủ:** M2 = 0/3 vì chỉ tính lượt rà có dấu vết. Chủ cho biết có góp ý trực tiếp ở Day 23 và Day 25 nhưng không nhớ nội dung, thời điểm; Vỹ cho biết Day 25 không có. M3 của Day 23 sửa từ 11 thành 15 vì lần đếm đầu bỏ sót 4 thay đổi bảng điểm. Xem [biên bản rà](review-vuvanchu.md).
 
 ## Quyết định: SỬA
 
@@ -17,7 +17,7 @@ Khi làm phần bài chung, bản nháp do Claude Code soạn được coi là x
 
 ## 2. Bằng chứng và framework
 
-- Trong 3 lab gần nhất (Day 23–25, 09–11/12/2026), hồ sơ Git chưa cho thấy người thứ hai rà trước mốc "xong"; Chủ đã báo có góp ý ngoài Git ở Day 23 và Day 25, cần đối chiếu thời điểm. Số đếm cũ sau mốc đó là **13 điểm nội dung**, riêng Day 23 là 11, đang chờ kiểm lại cách đếm.
+- Trong 3 lab gần nhất (Day 23–25, 09–11/12/2026), **0/3 lab** có dấu vết người thứ hai rà trước mốc "xong". Sau mốc đó phải sửa **17 điểm nội dung**, riêng Day 23 là 15.
 - Day 23: chi phí đợt thử **16,5 triệu đồng** vẫn còn nguyên sau lần tự soi theo rubric. Người rà phát hiện cách tính bỏ sót giờ trực; số sửa lại là khoảng **84 triệu đồng**.
 - Day 25: không có điểm sửa nào, nhưng Bài 1–3 được ghi "đã chốt" 4 phút sau bản nháp. Vì vậy không thể kết luận là không có lỗi.
 - Chính bài Lab 26 này cũng vào `main` lúc 11:20 ngày 12/12, trước khi có người rà. Ca này ghi riêng, không cộng vào 3 lab trên. Nó cho thấy chỉ mở pull request là chưa đủ, phải bật bắt buộc duyệt.
@@ -38,12 +38,12 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 | Chỉ số | Hiện tại | Mục tiêu |
 |---|---|---|
 | M1 · Nhận định đúng căn cứ trong nháp AI | Chưa đo | ≥ 90% |
-| M2 · Lab được rà chéo trước mốc "xong" | Chờ đối chiếu; hồ sơ Git cũ 0/3 | 100% |
-| M3 · Điểm sửa nội dung sau mốc "xong" | 11 – 2 – 0, chờ kiểm lại Day 23 | ≤ 2 ở mọi lab |
+| M2 · Lab được rà chéo trước mốc "xong" | 0/3 | 100% |
+| M3 · Điểm sửa nội dung sau mốc "xong" | 15 – 2 – 0 | ≤ 2 ở mọi lab |
 | M4 · Lỗi trọng yếu lọt vào bản nộp | Chưa đo | 0 |
 | M5 · Thời gian từ nháp đủ phần đến bản cuối | Trung vị 77 phút | Trung vị ≤ 120 phút |
 
-**Không chọn Tiếp tục** vì bằng chứng M2 và M3 đang cần đối chiếu, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 27 phút đến commit cuối nhưng việc rà ngoài Git còn cần đối chiếu. Sau đối chiếu thời gian commit gốc, baseline M5 sửa từ 116–77–23 thành 116–77–27 phút; trung vị hiển thị vẫn 77 phút.
+**Không chọn Tiếp tục** vì M2 và M3 chưa đạt, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 27 phút đến commit cuối nhưng không có dấu vết rà trước. Sau đối chiếu thời gian commit gốc, baseline M5 sửa từ 116–77–23 thành 116–77–27 phút; trung vị hiển thị vẫn 77 phút.
 
 **Nhóm sẽ đổi quyết định khi:**
 
@@ -57,7 +57,7 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 |---|---|---|---|
 | Đo baseline M1, M4 trên 3 lab cũ, 20 nhận định mỗi lab | Vũ Văn Chủ | 19/12/2026 | Codex đã rà thử 20 mục/lab và một phần số trọng yếu; [tổng hợp](baseline-m1-m4-vuvanchu.md). Chủ cho biết không có bản AI nguyên trạng nên M1 chính thức chưa đo; M4 chưa chốt, Anh chưa kiểm lại ngẫu nhiên 10 dòng |
 | Bật bắt buộc 1 lượt duyệt cho `main`. [Mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) đã soạn ngày 12/12 | Đào Quang Huy | 19/12/2026 | Vỹ thử gộp khi chưa duyệt: phải bị chặn |
-| [Bảng theo dõi M1–M5 và phút rà](metric-tracker.md) đã lập và nhập lại baseline ngày 12/12; bổ sung M1/M4 khi Chủ kiểm xong | Vũ Đức Anh | 19/12/2026 | Đối chiếu lại M2 và M3 theo biên bản rà; M5 có trung vị 77 phút; M1/M4 và phút rà cũ vẫn ghi "Chưa đo" |
+| [Bảng theo dõi M1–M5 và phút rà](metric-tracker.md) đã lập và nhập lại baseline ngày 12/12; bổ sung M1/M4 khi Chủ kiểm xong | Vũ Đức Anh | 19/12/2026 | Tái tính được M2 = 0/3, M3 = 15–2–0 và trung vị M5 77 phút; M1/M4 và phút rà cũ vẫn ghi "Chưa đo" |
 | Chạy luồng mới trên 1 lab, họp quyết định lần đầu | Cả nhóm, Huy chủ trì | 13/01/2027 | M2 đạt, M4 = 0 |
 
 ## Sử dụng AI
@@ -68,11 +68,12 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 - **Phần Vũ Đức Anh, có AI hỗ trợ:** dùng Codex đọc mục 6–7, mô phỏng W1–W3 trên giấy với chính Lab 26, rà các nhánh thiếu người/thiếu nguồn và lập bảng theo dõi. Dùng Python tính lại bộ số 116, 77, 23 của hướng dẫn; sau đó truy xuất sáu commit gốc qua GitHub API, tính chênh lệch đến giây và hiệu chỉnh M5 thành 115–77–27 phút, trung vị hiển thị vẫn 77. Đây là rà tài liệu có AI hỗ trợ, chưa phải pilot hay xác nhận duyệt độc lập của một người; không suy đoán trải nghiệm cá nhân hoặc phút rà chưa có log.
 - **Hiệu chỉnh M5 lần cuối:** Claude Code (Huy dùng) phát hiện Day 23 còn commit cuối `8b74895` lúc 13:04:25 mà bộ số 115–77–27 của Anh chưa tính. Đã kiểm bằng git và sửa thành 116–77–27 phút để cả ba lab dùng cùng quy tắc; trung vị và quyết định không đổi.
 - **Phần Đỗ Hồng Vỹ, có AI hỗ trợ:** dùng Antigravity (Gemini) truy xuất lịch sử commit và diff Day 25 qua GitHub API, chạy thử 3 ca giả định của mục 9 và đối chiếu từng số liệu giữa memo với dashboard. Vỹ trực tiếp xác nhận thực tế ngoài GitHub của Day 25 (chưa đọc/góp ý trước 18:28 → giữ 0/3), xác nhận nhận phần việc M2/hạn 19/12 và kiểm lại toàn bộ sửa đổi; chưa thay thế lượt duyệt độc lập trên pull request.
-- **Phần Vũ Văn Chủ, có AI hỗ trợ:** Codex đối chiếu nhật ký Day 23, commit và nội dung ô trong bảng tính Day 24, tính lại chi phí từ giả định giờ trực, đơn giá và hạ tầng; ghi nguồn, phép tính và giới hạn tại [biên bản rà](review-vuvanchu.md). Codex rà thử 20 mục mỗi lab và một phần số trọng yếu; các tỷ lệ và M4 chính thức chưa chốt, chi tiết ở [tổng hợp](baseline-m1-m4-vuvanchu.md). Chủ cho biết đã góp ý ngoài Git ở cả Day 23 và 25 trước khi lên nhánh chính, nhưng không nhớ nội dung và thời điểm cụ thể; cần đối chiếu với Vỹ. Chưa thay cho lượt duyệt độc lập của người thật.
+- **Phần Vũ Văn Chủ, có AI hỗ trợ:** Codex đối chiếu nhật ký Day 23, commit và nội dung ô trong bảng tính Day 24, tính lại chi phí từ giả định giờ trực, đơn giá và hạ tầng; ghi nguồn, phép tính và giới hạn tại [biên bản rà](review-vuvanchu.md). Codex rà thử 20 mục mỗi lab và một phần số trọng yếu; các tỷ lệ và M4 chính thức chưa chốt, chi tiết ở [tổng hợp](baseline-m1-m4-vuvanchu.md). Chủ cho biết đã góp ý ngoài Git ở cả Day 23 và 25 trước khi lên nhánh chính, nhưng không nhớ nội dung và thời điểm cụ thể; điều này chưa khớp với lời Vỹ về Day 25. Chưa thay cho lượt duyệt độc lập của người thật.
+- **Chốt M2 và M3:** Claude Code đối chiếu góp ý của Chủ với nhật ký Day 23, nơi 9 góp ý và 4 thay đổi bảng điểm được ghi riêng, rồi đề xuất M2 = 0/3 và M3 = 15–2–0. Huy quyết định chốt theo đề xuất này.
 - **Rà chéo của nhóm (bắt buộc trước khi nộp, theo chính can thiệp A1).** Bản nháp đã vào `main` trước khi rà, nên đây là rà bù theo hành động của M2. Đào Quang Huy là người soạn nên không tính là người rà:
 
 | Người rà | Phần rà | Kết quả, đã giữ hoặc sửa gì |
 |---|---|---|
-| Vũ Văn Chủ | Mục 2, số 13 điểm sửa, nguyên nhân A2 | Codex đã đối chiếu nhật ký, commit và ô bảng tính gốc, tính lại 83,96 triệu đồng; giữ cách đếm 2 điểm Day 24 với giới hạn đã nêu và sửa cách diễn đạt A2. Chủ cho biết có góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính nhưng không nhớ chi tiết; cần đối chiếu với Vỹ, kiểm lại M2 và 11 điểm Day 23/tổng 13; [chi tiết](review-vuvanchu.md), chờ duyệt độc lập. |
+| Vũ Văn Chủ | Mục 2, số 13 điểm sửa, nguyên nhân A2 | Codex đã đối chiếu nhật ký, commit và ô bảng tính gốc, tính lại 83,96 triệu đồng; giữ cách đếm 2 điểm Day 24 với giới hạn đã nêu và sửa cách diễn đạt A2. Chủ cho biết có góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính nhưng không nhớ chi tiết; đề nghị kiểm lại M2 và 11 điểm Day 23/tổng 13. Sau đó nhóm trưởng chốt M2 = 0/3, M3 = 15–2–0 (tổng 17); [chi tiết](review-vuvanchu.md), chờ Chủ xác nhận khi duyệt. |
 | Vũ Đức Anh | Workflow, bàn giao, ngưỡng M1–M5 | Đã mô phỏng W1–W3 với Codex, sửa B1/B2/B3, làm rõ mẫu M1 và lập [bảng theo dõi](metric-tracker.md); giữ target và tạm giữ hạn phản hồi 60 phút, sửa 45 phút để thử. Đã đối chiếu sáu commit gốc, hiệu chỉnh M5 thành 115–77–27 phút (trung vị hiển thị 77), hoàn thiện MSSV/tiêu đề cá nhân trong TEAM và đồng bộ tài liệu sau cập nhật của Vỹ; [biên bản rà](review-vuducanh.md) không thay cho người thật duyệt pull request. |
 | Đỗ Hồng Vỹ | Bằng chứng Day 25, lộ trình, luật quyết định, memo khớp dashboard | Đã kiểm bằng chứng Day 25, mục 8–9 và đối chiếu memo–dashboard bằng cách đọc diff `b99d838...6b46cdd` (cùng commit cuối `1e1d87a`), xác nhận không có góp ý ngoài GitHub trước 18:28 và thử 3 ca giả định (khớp 3/3). Giữ M2 = 0/3, 0 điểm sửa nội dung Day 25, trung vị 77 phút, quyết định SỬA và nhận phần việc M2/hạn 19/12. Đã sửa điều kiện qua Ngày 60 đủ 5 chỉ số, vá lỗ hổng biên `M4 ≥ 1` và trung vị M5 ở mục 9 dòng 3, ghi rõ mốc Tết 06/02/2027 và đồng bộ M5 ở memo; đề nghị bổ sung cột MSSV vào `TEAM.md` theo `SUBMISSION.md`, chi tiết tại [biên bản rà](review-dohongvy.md); chưa thay cho lượt duyệt pull request. |

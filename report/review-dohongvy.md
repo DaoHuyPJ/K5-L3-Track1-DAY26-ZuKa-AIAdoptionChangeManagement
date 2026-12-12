@@ -1,5 +1,7 @@
 # Kết quả rà của Đỗ Hồng Vỹ · Day 25, lộ trình và quyết định
 
+> **Cập nhật M3, 12/12/2026:** M3 hiện hành là **15–2–0**, tổng 17; số 11–2–0 và tổng 13 bên dưới là số lúc rà. M2 vẫn là 0/3.
+
 > **Đính chính M5, 12/12/2026:** Day 23 còn commit cuối `8b74895` lúc 13:04:25, nên M5 là 116 phút (6.949 giây), không phải 115. Baseline hiện hành là **116–77–27 phút**, trung vị vẫn **77 phút**. Nội dung bên dưới giữ nguyên như lúc rà.
 
 **Ngày:** 12/12/2026 · **Phạm vi:** [dashboard mục 2 (Day 25), mục 8, mục 9](dashboard-v2.md), đối chiếu [memo](decision-memo.md) với dashboard, việc giao cho Vỹ (memo mục 5, owner M2 ở dashboard mục 7) và hồ sơ nộp bài [SUBMISSION.md](../SUBMISSION.md). Antigravity (Gemini) hỗ trợ truy xuất lịch sử commit/diff Day 25 qua GitHub API, chạy thử 3 ca giả định và đối chiếu số liệu; Đỗ Hồng Vỹ trực tiếp xác nhận thực tế ngoài GitHub của Day 25 và xác nhận nhận việc. Tài liệu này nằm trên nhánh riêng `vy/ra-cheo-lab26` (mở pull request gộp vào `huy/ra-cheo-lab26`), không thay thế lượt **Approve** của người thật trên PR #2.

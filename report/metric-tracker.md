@@ -4,7 +4,7 @@
 
 ## Baseline Day 23–25
 
-> **Chờ xác minh M2 và M3:** Chủ xác nhận có góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính, chưa khớp xác nhận của Vỹ về Day 25; cần đối chiếu thời điểm trước mốc xong. M3 Day 23 cũng cần làm rõ bốn thay đổi bảng điểm. Các số M2/M3 trong bảng là số cũ theo hồ sơ, chưa chốt; xem [biên bản rà](review-vuvanchu.md).
+> **Đã chốt M2 và M3, 12/12/2026:** M2 = 0/3 theo dấu vết; trao đổi trực tiếp mà Chủ nhớ ở Day 23 và Day 25 không xác định được nội dung, thời điểm nên không tính. M3 Day 23 = 15, gồm 2 điểm tự soi, 9 góp ý và 4 thay đổi bảng điểm; xem [biên bản rà](review-vuvanchu.md).
 
 > **Rà M1/M4 ngày 12/12:** Codex đã rà thử 20 mục mỗi lab và một phần số trọng yếu; [tổng hợp và ba biên bản](baseline-m1-m4-vuvanchu.md). Chủ xác nhận không có bản AI nguyên trạng; mẫu thăm dò không đáp ứng toàn bộ định nghĩa M1, M4 chưa kiểm đủ và chưa xác định commit lúc nộp. Vì vậy bảng dưới chưa điền tỷ lệ M1 hay số M4 chính thức; Anh chưa kiểm chéo 10 dòng.
 
@@ -12,11 +12,11 @@ M2/M3 nhập lại từ dashboard mục 2/7; M5 đã đối chiếu trực tiế
 
 | Lab | M1 đạt / đã kiểm | M2 lab có dấu vết rà trước xong | M3 điểm sửa sau xong | M4 lỗi trọng yếu sau nộp | Nháp đủ phần (UTC+7) | Bản cuối (UTC+7) | M5 phút trôi qua | Phút rà thực | Nguồn |
 |---|---|---:|---:|---|---|---|---:|---|---|
-| Day 23 | Chưa đo | 0 theo Git; chờ đối chiếu | 11 sơ bộ | Chưa đo | 09/12/2026 11:08:36 | 09/12/2026 13:04:25 | 116 | Chưa đo | [Nháp ef741f1](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [cuối 8b74895](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/8b74895) |
+| Day 23 | Chưa đo | 0 | 15 | Chưa đo | 09/12/2026 11:08:36 | 09/12/2026 13:04:25 | 116 | Chưa đo | [Nháp ef741f1](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [cuối 8b74895](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/8b74895) |
 | Day 24 | Chưa đo | 0 | 2 | Chưa đo | 10/12/2026 10:00:27 | 10/12/2026 11:17:10 | 77 | Chưa đo | [Nháp 2b2ab4f](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/2b2ab4f), [cuối ecedf5b](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/ecedf5b) |
-| Day 25 | Chưa đo | 0 theo Git; chờ đối chiếu | 0 | Chưa đo | 11/12/2026 18:24:36 | 11/12/2026 18:51:17 | 27 | Chưa đo | [Nháp b99d838](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [cuối 1e1d87a](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) |
+| Day 25 | Chưa đo | 0 | 0 | Chưa đo | 11/12/2026 18:24:36 | 11/12/2026 18:51:17 | 27 | Chưa đo | [Nháp b99d838](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [cuối 1e1d87a](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) |
 
-Tổng hợp: **M1 Chưa đo; M2 chờ đối chiếu (0/3 theo Git); M3 sơ bộ 11–2–0, tổng 13 chờ kiểm lại Day 23; M4 Chưa đo; M5 = 116–77–27 phút, trung vị hiển thị 77 phút.** M5 chưa làm tròn là 115,8167; 76,7167; 26,6833 phút; trung vị chính xác 76,7167 phút. Số 116–77–23 ở lượt đầu đã được hiệu chỉnh; cả ba lab đều lấy commit cuối trên nhánh chính (Day 23 là `8b74895`, Day 25 là `1e1d87a`). Phút rà thực Chưa đo, không suy từ M5. Không cộng Lab 26 vào baseline ba lab này.
+Tổng hợp: **M1 Chưa đo; M2 = 0/3 = 0%; M3 = 15–2–0, tổng 17, trung vị 2; M4 Chưa đo; M5 = 116–77–27 phút, trung vị hiển thị 77 phút.** M5 chưa làm tròn là 115,8167; 76,7167; 26,6833 phút; trung vị chính xác 76,7167 phút. Số 116–77–23 ở lượt đầu đã được hiệu chỉnh; cả ba lab đều lấy commit cuối trên nhánh chính (Day 23 là `8b74895`, Day 25 là `1e1d87a`). Phút rà thực Chưa đo, không suy từ M5. Không cộng Lab 26 vào baseline ba lab này.
 
 ## Cách điền kỳ thử
 

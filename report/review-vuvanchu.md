@@ -1,5 +1,7 @@
 # Biên bản rà bằng chứng và QA · Vũ Văn Chủ
 
+> **Phản hồi của nhóm trưởng về góp ý `Chặn`, 12/12/2026:** nhận góp ý. Nhật ký Day 23 ghi 9 góp ý đánh số (1)–(9), rồi ghi riêng 4 thay đổi bảng điểm: công sức việc 1 và 2, tự tin việc 5, độ phủ việc 7. Bốn thay đổi này không nằm trong 9 góp ý và làm đổi thứ hạng ưu tiên, nên tính thêm 4: **Day 23 = 2 + 9 + 4 = 15, tổng 17**. **M2 giữ 0/3** vì định nghĩa yêu cầu có dấu vết; lời kể của Chủ và Vỹ được ghi trong dashboard. Chờ Chủ đóng góp ý. Nội dung bên dưới giữ nguyên như lúc rà.
+
 **Ngày:** 12/12/2026 · **Phạm vi:** memo mục 2; dashboard mục 2 và mục 5 cột A2. Codex thực hiện rà theo yêu cầu của Chủ, đối chiếu nguồn gốc và tính lại; đây chưa phải xác nhận duyệt độc lập của Chủ trên pull request.
 
 ## 1. Chi phí Day 23
