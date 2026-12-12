@@ -111,7 +111,7 @@ Không dùng ADKAR vì chưa có bằng chứng người dùng không muốn ho�
 | Bắt đầu, kết thúc | Nhận đề → nháp đủ phần nằm trên `main` | Nhận đề → nháp đủ phần nằm trên nhánh riêng, nhãn "Nháp" |
 | Bước 1 | Một người giao cả đề cho Claude Code | Nhóm chia phần; **mỗi người phụ trách tự viết 3 gạch đầu dòng**: kết luận, căn cứ, điều chưa biết |
 | Bước 2 | Claude Code soạn tất cả các phần | Claude Code soạn từng phần theo 3 gạch đầu dòng, **kèm bảng căn cứ** |
-| Bước 3 | Người soạn đọc lại rồi commit lên `main` | Người phụ trách đọc từng dòng, mở pull request |
+| Bước 3 | Người soạn đọc lại rồi commit lên `main` | Người phụ trách đọc từng dòng, mở pull request; ghi tên người soạn, người rà không soạn phần đó, người dự phòng và nhóm trưởng nhận bản chốt |
 | Đường lui | Không quy định | Claude Code không truy cập được hoặc sai hai lần ở cùng một chỗ: người phụ trách tự viết phần đó |
 
 ### W2 · Kiểm căn cứ
@@ -121,7 +121,7 @@ Không dùng ADKAR vì chưa có bằng chứng người dùng không muốn ho�
 | Bắt đầu, kết thúc | Nháp có số → số khớp giữa các tệp | Nháp có số → mỗi số có nguồn, ghi ước lượng, hoặc bị bỏ |
 | Bước 1 | Claude Code đối chiếu số giữa các tệp | Người phụ trách đánh dấu số trọng yếu trong bảng căn cứ |
 | Bước 2 | Chạy script định dạng | Script kiểm định dạng; **người rà tính lại số trọng yếu từ đầu vào**, rồi mới so với số của AI |
-| Bước 3 | Người soạn duyệt | Lệch quá 5% hoặc khác giả định: trả về W1. Không tìm được nguồn: ghi "ước lượng" và không dùng làm căn cứ chính |
+| Bước 3 | Người soạn duyệt | Lệch quá 5%, khác giả định, hoặc sai số làm đổi quyết định/ngưỡng dù không quá 5%: góp ý `Chặn`, trả về W1. Người soạn sửa xong phải gửi lại đúng người rà để tính lại và đóng góp ý. Không tìm được nguồn: ghi "ước lượng" và không dùng làm căn cứ chính |
 | Đường lui | Không quy định | Người rà không tính lại được: bỏ số khỏi kết luận, nêu cách đo sau |
 
 Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
@@ -144,9 +144,11 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 
 | Bàn giao | Khi nào | Người giao → người nhận | Thông tin tối thiểu | Hạn | Quá hạn thì |
 |---|---|---|---|---|---|
-| B1 · W1 → W2 | Nháp một phần xong | Người phụ trách → người rà của phần đó | Link pull request, bảng căn cứ, 1 câu kết luận, điều chưa chắc | Phản hồi trong 60 phút, và muộn nhất 3 giờ trước hạn nộp | Chuyển sang thành viên thứ ba, thêm 30 phút |
-| B2 · W2 → W1 | Có số không đạt hoặc không có căn cứ | Người rà → người phụ trách | Dòng sai, cách tính lại, loại lỗi | 45 phút | Bỏ số khỏi kết luận, ghi "chưa kiểm" |
-| B3 · W3 → chốt | Hết góp ý `Chặn` | Người rà → nhóm trưởng | Trạng thái duyệt, danh sách góp ý đã đóng | 60 phút trước hạn nộp | Nộp bản đã duyệt gần nhất, phần chưa duyệt ghi rõ "chưa rà chéo" |
+| B1 · W1 → W2 | Nháp một phần xong, có bảng căn cứ và tên người rà | Người phụ trách → người rà của phần đó | Link pull request, bảng căn cứ, 1 câu kết luận, điều chưa chắc, tên người dự phòng không soạn phần đó | Giao muộn nhất 4 giờ trước hạn nộp; người rà phản hồi trong 60 phút, muộn nhất 3 giờ trước hạn nộp | Chuyển sang người dự phòng đã ghi tên, thêm tối đa 30 phút; không tự duyệt |
+| B2 · W2 → W1 → W2 | Có số không đạt hoặc không có căn cứ | Người rà → người phụ trách → chính người rà | Dòng sai, cách tính lại, loại lỗi; link commit sửa và kết quả tính lại | Sửa trong 45 phút từ lúc nhận góp ý; người rà kiểm lại trong 30 phút từ commit sửa | Bỏ số chưa kiểm khỏi kết luận, ghi "chưa kiểm" ở bảng căn cứ và gửi lại người rà; góp ý `Chặn` chỉ đóng khi người nêu xác nhận |
+| B3 · W3 → chốt | Hết góp ý `Chặn`, người rà đã duyệt bản sửa cuối | Người rà → nhóm trưởng | Trạng thái duyệt gắn với commit cuối, danh sách góp ý đã đóng | Muộn nhất 60 phút trước hạn nộp | Dùng bản đã duyệt gần nhất; loại phần chưa duyệt khỏi bản nộp và ghi trong bàn giao. Nếu chưa có bản được duyệt, nhóm trưởng xử lý theo quy định gia hạn của lớp |
+
+**Ngân sách thời gian đề xuất, chưa đo pilot:** gọi hạn nộp là D. Từ D−240 đến D−60 có 180 phút: 60 phút phản hồi + 30 phút chuyển người dự phòng + 45 phút sửa + 30 phút rà lại + 15 phút xử lý tranh chấp. Một vòng sửa có thể nằm trong cửa sổ này; thêm vòng sửa thì phải giao sớm hơn hoặc dùng bản đã duyệt. Giữ tạm mức 60/45 phút để thử, chưa khẳng định phù hợp thực tế. Tổng thời gian chờ tối đa có thể vượt target M5 = 120 phút; M5 phải đo riêng, không suy ra từ hạn bàn giao. [Kết quả rà trên giấy của Anh](review-vuducanh.md).
 
 ### Ba ca thử trên giấy
 
@@ -172,8 +174,8 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 | Công thức, đơn vị | Số nhận định đúng và truy được căn cứ ÷ số nhận định được rút mẫu, % | Số lab có ít nhất 1 người không soạn duyệt, có dấu vết, trước mốc "xong" ÷ số lab trong kỳ | Số điểm sửa nội dung, đếm theo từng lab | Số lỗi ở số trọng yếu tìm thấy sau khi nộp, đếm theo từng lab | Phút giữa hai commit; dùng trung vị |
 | **Baseline** | **Chưa đo.** Đo ngược trên nháp gốc Day 23 (`ef741f1`), Day 24 (`2b2ab4f`), Day 25 (`b99d838`), 20 nhận định mỗi lab, xong trước 19/12/2026 | **0/3 lab** · Đã đo, 09–11/12/2026 | **11 – 2 – 0** (trung vị 2, tổng 13, 3 lab) · Đã đo | **Chưa đo.** Đo ngược trên bản cuối của 3 lab trên, trước 19/12/2026 | **116 – 77 – 23 phút** (trung vị 77, 3 lab) · Đã đo |
 | **Target** | ≥ 90% | 100% | ≤ 2 ở mọi lab | 0 | Trung vị ≤ 120 phút |
-| Ngưỡng hành động | < 90%: sửa. < 80%: dừng giao số liệu cho AI | < 100% | > 2 ở bất kỳ lab nào | ≥ 1 | > 120 phút |
-| **Dữ liệu đo** | Bảng căn cứ. Rút ngẫu nhiên 20 dòng mỗi lab, dưới 20 thì lấy hết | Thời điểm duyệt pull request so với thời điểm gộp | Commit và góp ý sau mốc "xong" | Kiểm lại trong 48 giờ sau nộp và nhận xét của người chấm | Thời gian commit |
+| Ngưỡng hành động | < 90%: sửa. < 80% trên ít nhất 60 nhận định: dừng giao số liệu cho AI theo mục 9; dưới 60 nhận định thì chưa đủ mẫu để đổi quyết định theo ngưỡng này | < 100% | > 2 ở bất kỳ lab nào | ≥ 1 | Trung vị > 120 phút |
+| **Dữ liệu đo** | Rút ngẫu nhiên 20 nhận định từ nháp AI gốc đã lưu, dưới 20 thì lấy hết; đối chiếu bảng căn cứ và nguồn, tính cả nhận định thiếu nguồn là không đạt | Người duyệt, commit được duyệt và thời điểm duyệt pull request so với lần đầu nháp đủ phần vào `main` | Commit và góp ý sau mốc "xong" | Kiểm lại trong 48 giờ sau nộp và nhận xét của người chấm; baseline lab cũ là kiểm hồi cứu bản cuối, ghi riêng ngày kiểm | Thời gian commit nháp đủ phần đầu tiên và bản cuối; cùng múi giờ UTC+7 |
 | Tần suất | Mỗi lab | Mỗi lab | Mỗi lab | Mỗi lab | Mỗi lab |
 | **Owner** | Vũ Văn Chủ | Đỗ Hồng Vỹ | Vũ Đức Anh | Vũ Văn Chủ | Vũ Đức Anh |
 | **Hành động khi xấu** | Phân loại lỗi; loại chiếm nhiều nhất thì chuyển về người tự làm ở lab sau | Không gộp vào `main`; rà bù trước khi nộp, thiếu người thì dùng thành viên thứ ba | Xem lại góp ý nào lẽ ra phải bắt ở W2, thêm vào danh sách kiểm của người rà | Sửa và báo người chấm nếu còn hạn; ngừng dùng AI cho loại số đó | Cắt phần phải rà còn kết luận và số trọng yếu; chia nháp nhỏ hơn |
@@ -185,6 +187,9 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 - M1 đo AI thô, M4 đo bài đã qua người. M1 thấp mà M4 = 0 nghĩa là người đang gánh lỗi cho AI.
 - M5 là thời gian trôi qua, không phải công sức. Khi thử sẽ ghi thêm phút rà thật.
 - Kỳ không có lab nhóm nào thì ghi "không có dữ liệu", không ghi 0%.
+- Gộp M1 theo tổng số nhận định đạt ÷ tổng số được kiểm, không lấy trung bình các tỷ lệ khi mẫu khác nhau. Mẫu 0 dòng hoặc chưa kiểm thì ghi "Chưa đo"; thiếu dữ liệu M1/M4 không được coi là đạt. M4 = 0 chỉ được ghi sau khi đã kiểm, kèm phạm vi mẫu; không có báo lỗi chưa đủ để kết luận 0.
+- M3 tính từng vấn đề một lần dù sửa nhiều tệp; không tính lỗi bắt trước mốc "xong". M5 sắp 23, 77, 116 nên trung vị là **77 phút**; với số lab chẵn lấy trung bình hai giá trị giữa. Khi M5 xấu vẫn phải rà toàn bộ số trọng yếu và đóng mọi góp ý `Chặn`.
+- Anh giữ [bảng theo dõi M1–M5 và phút rà](metric-tracker.md); Chủ xác nhận M1/M4, Vỹ xác nhận M2, Anh tổng hợp M3/M5. Dữ liệu Day 23–25 trong bảng là nhập lại baseline của mục 2, không phải kết quả luồng mới.
 
 ## 8. Lộ trình 30–60–90 ngày
 

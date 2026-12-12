@@ -55,7 +55,7 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 |---|---|---|---|
 | Đo baseline M1, M4 trên 3 lab cũ, 20 nhận định mỗi lab | Vũ Văn Chủ | 19/12/2026 | Bảng 60 dòng có nguồn; Anh kiểm lại ngẫu nhiên 10 dòng |
 | Bật bắt buộc 1 lượt duyệt cho `main`. [Mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) đã soạn ngày 12/12 | Đào Quang Huy | 19/12/2026 | Vỹ thử gộp khi chưa duyệt: phải bị chặn |
-| Lập bảng theo dõi M1–M5 và phút rà | Vũ Đức Anh | 19/12/2026 | Nhập lại số Day 23–25, phải ra đúng 0/3, 11–2–0 và 77 phút |
+| [Bảng theo dõi M1–M5 và phút rà](metric-tracker.md) đã lập và nhập lại baseline ngày 12/12; bổ sung M1/M4 khi Chủ kiểm xong | Vũ Đức Anh | 19/12/2026 | Tái tính được 0/3, 11–2–0 và 77 phút; M1/M4 và phút rà cũ vẫn ghi "Chưa đo" |
 | Chạy luồng mới trên 1 lab, họp quyết định lần đầu | Cả nhóm, Huy chủ trì | 13/01/2027 | M2 đạt, M4 = 0 |
 
 ## Sử dụng AI
@@ -63,10 +63,11 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 - **Dùng vào việc gì:** Claude Code đọc đề, trích mốc thời gian và thay đổi từ lịch sử git cùng nhật ký AI của các lab cũ, đề xuất nguyên nhân, soạn nháp toàn bộ dashboard và memo.
 - **Dữ liệu:** không tạo phỏng vấn, log hay kết quả thử. Số chưa có được ghi "Chưa đo". Ngưỡng và mục tiêu là đề xuất.
 - **Kiểm lại:** số trong mục 2 được đối chiếu với commit gốc bằng lệnh git. Việc phân loại "điểm sửa nội dung" do AI đề xuất.
+- **Phần Vũ Đức Anh, có AI hỗ trợ:** dùng Codex đọc mục 6–7, mô phỏng W1–W3 trên giấy với chính Lab 26, rà các nhánh thiếu người/thiếu nguồn và lập bảng theo dõi. Đối chiếu từng sửa đổi với bảng bàn giao và mục 9; dùng Python tính lại trung vị 116, 77, 23 và các tổng baseline. Đây là rà tài liệu có AI hỗ trợ, chưa phải pilot hay xác nhận duyệt độc lập của một người; không suy đoán trải nghiệm cá nhân hoặc phút rà chưa có log.
 - **Rà chéo của nhóm (bắt buộc trước khi nộp, theo chính can thiệp A1).** Bản nháp đã vào `main` trước khi rà, nên đây là rà bù theo hành động của M2. Đào Quang Huy là người soạn nên không tính là người rà:
 
 | Người rà | Phần rà | Kết quả, đã giữ hoặc sửa gì |
 |---|---|---|
 | Vũ Văn Chủ | Mục 2, số 13 điểm sửa, nguyên nhân A2 | ⚠️ CẦN ĐIỀN |
-| Vũ Đức Anh | Workflow, bàn giao, ngưỡng M1–M5 | ⚠️ CẦN ĐIỀN |
+| Vũ Đức Anh | Workflow, bàn giao, ngưỡng M1–M5 | Đã rà tài liệu với Codex: mô phỏng W1–W3 trên giấy bằng Lab 26, kiểm từng owner/ngưỡng và tính lại trung vị bằng Python, được 77 phút; giữ target M1–M5 và tạm giữ hạn phản hồi 60 phút, sửa 45 phút để thử. Đã sửa B1 ghi tên người dự phòng, B2 có lượt rà lại 30 phút, B3 chỉ dùng bản đã duyệt; làm rõ mẫu M1 và lập [bảng theo dõi](metric-tracker.md), chi tiết tại [biên bản rà](review-vuducanh.md); chưa thay cho người thật duyệt pull request. |
 | Đỗ Hồng Vỹ | Bằng chứng Day 25, lộ trình, luật quyết định, memo khớp dashboard | ⚠️ CẦN ĐIỀN |

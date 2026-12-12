@@ -28,9 +28,9 @@
 
 ### VuDucAnh
 
-- **Công việc đã làm:** ⚠️ CẦN ĐIỀN
-- **Minh chứng:** ⚠️ CẦN ĐIỀN
-- **Điều đã học:** ⚠️ CẦN ĐIỀN
+- **Công việc đã làm:** Ngày 12/12/2026, dùng Codex hỗ trợ rà dashboard mục 6–7, mô phỏng W1–W3 trên giấy với Lab 26; bổ sung tên người nhận/dự phòng, lượt rà lại sau sửa và đường lui chỉ dùng bản đã duyệt. Tính lại trung vị 116, 77, 23 bằng Python được 77 phút; rà khả năng đo và hành động của M1–M5, lập bảng theo dõi và nhập lại baseline Day 23–25. Đây là phần rà có AI hỗ trợ, chưa phải pilot hoặc lượt duyệt độc lập của người thật.
+- **Minh chứng:** [Dashboard mục 6–7](report/dashboard-v2.md#6-workflow-trước-và-sau), [biên bản rà và kiểm từng chỉ số](report/review-vuducanh.md), [bảng theo dõi M1–M5 và phút rà](report/metric-tracker.md), [kết quả rà trong memo](report/decision-memo.md#sử-dụng-ai).
+- **Điều đã học:** Từ B2, sửa xong chưa đủ để chốt: phải trả lại người nêu góp ý để tính lại và đóng `Chặn`. M5 = 77 phút là thời gian trôi qua giữa hai commit, không phải 77 phút công sức rà; vì vậy bảng theo dõi phải giữ riêng cột phút rà và không điền 0 khi chưa đo.
 
 ### DoHongVy
 
