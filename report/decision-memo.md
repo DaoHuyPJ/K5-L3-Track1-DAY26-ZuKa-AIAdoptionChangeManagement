@@ -13,11 +13,11 @@ Nhóm tiếp tục dùng Claude Code để soạn nháp, nhưng **không đưa b
 Khi làm phần bài chung, bản nháp do Claude Code soạn được coi là xong trước khi người khác đọc, rồi lỗi mới lộ ra ở bước rà chéo (W3). Có hai nguyên nhân gốc:
 
 - **A1, workflow:** không có điểm bàn giao bắt buộc giữa "nháp" và "xong". AI soạn cả bài trong một lượt nên việc chia phần mất tác dụng.
-- **A2, tin cậy:** không ai kiểm độc lập các số trọng yếu. Bước tự kiểm chỉ xem các tệp có khớp nhau không.
+- **A2, tin cậy:** thiếu kiểm độc lập các số trọng yếu. Ở Day 23, việc đối chiếu giữa các tệp và tự soi theo rubric vẫn bỏ sót tính lại chi phí theo giờ trực; đây là cách giải thích phù hợp với bằng chứng, chưa chứng minh toàn bộ nguyên nhân gốc.
 
 ## 2. Bằng chứng và framework
 
-- Trong 3 lab gần nhất (Day 23–25, 09–11/12/2026), **0/3 lab** có dấu vết người thứ hai rà trước mốc "xong". Sau mốc đó phải sửa **13 điểm nội dung**, riêng Day 23 là 11.
+- Trong 3 lab gần nhất (Day 23–25, 09–11/12/2026), hồ sơ Git chưa cho thấy người thứ hai rà trước mốc "xong"; Chủ đã báo có góp ý ngoài Git ở Day 23 và Day 25, cần đối chiếu thời điểm. Số đếm cũ sau mốc đó là **13 điểm nội dung**, riêng Day 23 là 11, đang chờ kiểm lại cách đếm.
 - Day 23: chi phí đợt thử **16,5 triệu đồng** vẫn còn nguyên sau lần tự soi theo rubric. Người rà phát hiện cách tính bỏ sót giờ trực; số sửa lại là khoảng **84 triệu đồng**.
 - Day 25: không có điểm sửa nào, nhưng Bài 1–3 được ghi "đã chốt" 4 phút sau bản nháp. Vì vậy không thể kết luận là không có lỗi.
 - Chính bài Lab 26 này cũng vào `main` lúc 11:20 ngày 12/12, trước khi có người rà. Ca này ghi riêng, không cộng vào 3 lab trên. Nó cho thấy chỉ mở pull request là chưa đủ, phải bật bắt buộc duyệt.
@@ -38,12 +38,12 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 | Chỉ số | Hiện tại | Mục tiêu |
 |---|---|---|
 | M1 · Nhận định đúng căn cứ trong nháp AI | Chưa đo | ≥ 90% |
-| M2 · Lab được rà chéo trước mốc "xong" | 0/3 | 100% |
-| M3 · Điểm sửa nội dung sau mốc "xong" | 11 – 2 – 0 | ≤ 2 ở mọi lab |
+| M2 · Lab được rà chéo trước mốc "xong" | Chờ đối chiếu; hồ sơ Git cũ 0/3 | 100% |
+| M3 · Điểm sửa nội dung sau mốc "xong" | 11 – 2 – 0, chờ kiểm lại Day 23 | ≤ 2 ở mọi lab |
 | M4 · Lỗi trọng yếu lọt vào bản nộp | Chưa đo | 0 |
 | M5 · Thời gian từ nháp đủ phần đến bản cuối | Trung vị 77 phút | Trung vị ≤ 120 phút |
 
-**Không chọn Tiếp tục** vì M2 và M3 chưa đạt, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 27 phút đến commit cuối nhưng không có dấu vết rà trước. Sau đối chiếu thời gian commit gốc, baseline M5 sửa từ 116–77–23 thành 116–77–27 phút; trung vị hiển thị vẫn 77 phút.
+**Không chọn Tiếp tục** vì bằng chứng M2 và M3 đang cần đối chiếu, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 27 phút đến commit cuối nhưng việc rà ngoài Git còn cần đối chiếu. Sau đối chiếu thời gian commit gốc, baseline M5 sửa từ 116–77–23 thành 116–77–27 phút; trung vị hiển thị vẫn 77 phút.
 
 **Nhóm sẽ đổi quyết định khi:**
 
@@ -57,7 +57,7 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 |---|---|---|---|
 | Đo baseline M1, M4 trên 3 lab cũ, 20 nhận định mỗi lab | Vũ Văn Chủ | 19/12/2026 | Bảng 60 dòng có nguồn; Anh kiểm lại ngẫu nhiên 10 dòng |
 | Bật bắt buộc 1 lượt duyệt cho `main`. [Mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) đã soạn ngày 12/12 | Đào Quang Huy | 19/12/2026 | Vỹ thử gộp khi chưa duyệt: phải bị chặn |
-| [Bảng theo dõi M1–M5 và phút rà](metric-tracker.md) đã lập và nhập lại baseline ngày 12/12; bổ sung M1/M4 khi Chủ kiểm xong | Vũ Đức Anh | 19/12/2026 | Tái tính được 0/3, 11–2–0 và 77 phút; M1/M4 và phút rà cũ vẫn ghi "Chưa đo" |
+| [Bảng theo dõi M1–M5 và phút rà](metric-tracker.md) đã lập và nhập lại baseline ngày 12/12; bổ sung M1/M4 khi Chủ kiểm xong | Vũ Đức Anh | 19/12/2026 | Đối chiếu lại M2 và M3 theo biên bản rà; M5 có trung vị 77 phút; M1/M4 và phút rà cũ vẫn ghi "Chưa đo" |
 | Chạy luồng mới trên 1 lab, họp quyết định lần đầu | Cả nhóm, Huy chủ trì | 13/01/2027 | M2 đạt, M4 = 0 |
 
 ## Sử dụng AI

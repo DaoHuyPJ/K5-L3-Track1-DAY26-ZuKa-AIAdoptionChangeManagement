@@ -176,7 +176,7 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 |---|---|---|---|---|---|
 | **Cấp** | **Sản phẩm** (đầu ra AI thô) | **Workflow** | **Workflow** | **Workflow** (đầu ra đã qua người kiểm) | **Workflow** |
 | Công thức, đơn vị | Số nhận định đúng và truy được căn cứ ÷ số nhận định được rút mẫu, % | Số lab có ít nhất 1 người không soạn duyệt, có dấu vết, trước mốc "xong" ÷ số lab trong kỳ | Số điểm sửa nội dung, đếm theo từng lab | Số lỗi ở số trọng yếu tìm thấy sau khi nộp, đếm theo từng lab | Chênh lệch `committer.date` giữa hai commit, tính theo giây rồi đổi ra phút; dùng trung vị và làm tròn đến phút gần nhất khi hiển thị |
-| **Baseline** | **Chưa đo.** Đo ngược trên nháp gốc Day 23 (`ef741f1`), Day 24 (`2b2ab4f`), Day 25 (`b99d838`), 20 nhận định mỗi lab, xong trước 19/12/2026 | **0/3 lab** · Đã đo, 09–11/12/2026 | **11 – 2 – 0** (trung vị 2, tổng 13, 3 lab) · Đã đo | **Chưa đo.** Đo ngược trên bản cuối của 3 lab trên, trước 19/12/2026 | **116 – 77 – 27 phút** (trung vị hiển thị 77, 3 lab) · Đã đối chiếu commit gốc |
+| **Baseline** | **Chưa đo.** Đo ngược trên nháp gốc Day 23 (`ef741f1`), Day 24 (`2b2ab4f`), Day 25 (`b99d838`), 20 nhận định mỗi lab, xong trước 19/12/2026 | **Chờ đối chiếu** · Hồ sơ Git cũ 0/3, có xác nhận ngoài Git cần kiểm thời điểm | **11 – 2 – 0** (tổng cũ 13) · Day 23 chờ kiểm lại cách đếm | **Chưa đo.** Đo ngược trên bản cuối của 3 lab trên, trước 19/12/2026 | **116 – 77 – 27 phút** (trung vị hiển thị 77, 3 lab) · Đã đối chiếu commit gốc |
 | **Target** | ≥ 90% | 100% | ≤ 2 ở mọi lab | 0 | Trung vị ≤ 120 phút |
 | Ngưỡng hành động | < 90%: sửa. < 80% trên ít nhất 60 nhận định: dừng giao số liệu cho AI theo mục 9; dưới 60 nhận định thì chưa đủ mẫu để đổi quyết định theo ngưỡng này | < 100% | > 2 ở bất kỳ lab nào | ≥ 1 | Trung vị > 120 phút |
 | **Dữ liệu đo** | Rút ngẫu nhiên 20 nhận định từ nháp AI gốc đã lưu, dưới 20 thì lấy hết; đối chiếu bảng căn cứ và nguồn, tính cả nhận định thiếu nguồn là không đạt | Người duyệt, commit được duyệt và thời điểm duyệt pull request so với lần đầu nháp đủ phần vào `main` | Commit và góp ý sau mốc "xong" | Kiểm lại trong 48 giờ sau nộp và nhận xét của người chấm; baseline lab cũ là kiểm hồi cứu bản cuối, ghi riêng ngày kiểm | Thời gian commit nháp đủ phần đầu tiên và bản cuối; cùng múi giờ UTC+7 |
@@ -186,7 +186,7 @@ Mẫu bảng căn cứ, điền bằng ca thật của Day 23:
 
 **Đọc chỉ số cho đúng**
 
-- M3 chỉ có nghĩa khi M2 đạt. Day 25 có M3 = 0 nhưng M2 không đạt, nên không được coi là chất lượng tốt.
+- M3 chỉ có nghĩa khi M2 đạt. Day 25 có M3 = 0 nhưng bằng chứng rà trước còn phải đối chiếu, nên chưa được coi là chất lượng tốt.
 - Lỗi người rà bắt được *trước* mốc "xong" ghi riêng, không tính vào M3. Bắt được nhiều là luồng đang hoạt động.
 - M1 đo AI thô, M4 đo bài đã qua người. M1 thấp mà M4 = 0 nghĩa là người đang gánh lỗi cho AI.
 - M5 là thời gian trôi qua, không phải công sức. Khi thử sẽ ghi thêm phút rà thật.
@@ -219,4 +219,4 @@ Xét từ trên xuống, dừng ở dòng đầu tiên khớp. **Chất lượng
 
 **Khi chỉ số trái chiều:** nhanh hơn (M5 giảm) mà phải sửa nhiều hơn (M3 tăng) hoặc còn lỗi lọt (M4 ≥ 1) thì chọn **SỬA** hoặc **DỪNG**, không tiếp tục. Chậm hơn baseline 77 phút nhưng M1, M2, M4 đạt và M5 không quá 120 phút thì chấp nhận.
 
-**Trạng thái ngày 12/12/2026:** M2 = 0/3 (Lab 26 cũng không đạt) và có lab M3 = 11, M1 và M4 chưa đo → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định. [Biên bản rà Day 25, lộ trình và luật quyết định của Vỹ](review-dohongvy.md).
+**Trạng thái ngày 12/12/2026:** M2 và M3 cần đối chiếu lại, M1 và M4 chưa đo; bằng chứng chưa đủ → khớp dòng 3 → **SỬA**. Mẫu 60 nhận định vẫn nhỏ, nên kết quả gần ngưỡng 80% hoặc 90% phải đo thêm một lab trước khi đổi quyết định. [Biên bản rà Day 25, lộ trình và luật quyết định của Vỹ](review-dohongvy.md).
