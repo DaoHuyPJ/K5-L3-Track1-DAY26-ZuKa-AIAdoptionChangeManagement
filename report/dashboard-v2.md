@@ -4,6 +4,8 @@
 
 > **Bằng chứng cần đối chiếu trước khi chốt:** Chủ xác nhận đã góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính; Day 25 chưa khớp với xác nhận trước đó của Vỹ. Các số M2 = 0/3 và M3 = 11–2–0 bên dưới là số theo hồ sơ trước lượt rà này, chưa được xác nhận cuối cùng. Cần đối chiếu thời điểm và quy tắc đếm theo [biên bản rà](review-vuvanchu.md); chưa suy ra M2 cuối từ các lời xác nhận chưa khớp.
 
+> **M1/M4, kiểm hồi cứu 12/12:** Đã rà thử 20 mục mỗi lab và một phần số trọng yếu. Chủ cho biết không có bản AI nguyên trạng; M1 chính thức chưa đo và M4 chưa chốt. Xem [tổng hợp và giới hạn](baseline-m1-m4-vuvanchu.md).
+
 **Cách đọc số trong bài.** `Đã đo` là số lấy lại được từ lịch sử git hoặc nhật ký AI của các lab cũ. `Chưa đo` là chưa có số, kèm kế hoạch đo. `Mục tiêu` là mức mong muốn, không phải kết quả.
 
 ## 1. Phạm vi

@@ -22,8 +22,8 @@
 
 ### VuVanChu-2A202603873
 
-- **Công việc đã làm:** Ngày 12/12/2026, yêu cầu Codex rà bằng chứng Day 23–24, gồm so sánh ô trong bảng tính Day 24, tính lại chi phí trực và đối chiếu nguyên nhân A2. Cho biết đã góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính nhưng không nhớ nội dung, thời điểm cụ thể; cần đối chiếu với Vỹ. Số đếm M3 còn cần làm rõ bốn thay đổi bảng điểm; việc rà có AI hỗ trợ, chưa thay cho Chủ trực tiếp duyệt PR.
-- **Minh chứng:** [Biên bản rà và nguồn gốc](report/review-vuvanchu.md), [dashboard mục 2 và 5](report/dashboard-v2.md), [kết quả trong memo](report/decision-memo.md#sử-dụng-ai).
+- **Công việc đã làm:** Ngày 12/12/2026, yêu cầu Codex rà bằng chứng Day 23–24, gồm so sánh ô trong bảng tính Day 24, tính lại chi phí trực và đối chiếu nguyên nhân A2. Cung cấp và xác nhận ba link repo đã nộp, cho biết không có bản AI nguyên trạng; Codex rà thử 20 mục mỗi lab và kiểm một phần số trọng yếu. Cho biết đã góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính nhưng không nhớ nội dung, thời điểm cụ thể; cần đối chiếu với Vỹ. M3 cần làm rõ bốn thay đổi bảng điểm; M1/M4 chưa chốt và việc rà có AI hỗ trợ chưa thay cho Chủ trực tiếp duyệt PR.
+- **Minh chứng:** [Biên bản rà và nguồn gốc](report/review-vuvanchu.md), [kiểm Day 23](report/baseline-day23-vuvanchu.md), [Day 24](report/baseline-day24-vuvanchu.md), [Day 25](report/baseline-day25-vuvanchu.md), [kết quả trong memo](report/decision-memo.md#sử-dụng-ai).
 - **Điều đã học:** Số khớp giữa các tệp vẫn có thể sai nếu cùng bỏ sót giờ trực; tính lại từ giả định cho thấy chi phí Day 23 khoảng 84 triệu đồng. Khi đếm điểm sửa phải xác định đơn vị và kiểm tra trùng lặp, nhất là bốn thay đổi bảng điểm ghi riêng trong nhật ký.
 
 ### VuDucAnh-2A202603714

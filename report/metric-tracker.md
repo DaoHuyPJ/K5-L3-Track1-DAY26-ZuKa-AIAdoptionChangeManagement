@@ -6,6 +6,8 @@
 
 > **Chờ xác minh M2 và M3:** Chủ xác nhận có góp ý ngoài Git trước khi Day 23 và Day 25 lên nhánh chính, chưa khớp xác nhận của Vỹ về Day 25; cần đối chiếu thời điểm trước mốc xong. M3 Day 23 cũng cần làm rõ bốn thay đổi bảng điểm. Các số M2/M3 trong bảng là số cũ theo hồ sơ, chưa chốt; xem [biên bản rà](review-vuvanchu.md).
 
+> **Rà M1/M4 ngày 12/12:** Codex đã rà thử 20 mục mỗi lab và một phần số trọng yếu; [tổng hợp và ba biên bản](baseline-m1-m4-vuvanchu.md). Chủ xác nhận không có bản AI nguyên trạng; mẫu thăm dò không đáp ứng toàn bộ định nghĩa M1, M4 chưa kiểm đủ và chưa xác định commit lúc nộp. Vì vậy bảng dưới chưa điền tỷ lệ M1 hay số M4 chính thức; Anh chưa kiểm chéo 10 dòng.
+
 M2/M3 nhập lại từ dashboard mục 2/7; M5 đã đối chiếu trực tiếp `committer.date` của sáu commit gốc qua GitHub API ngày 12/12/2026. Không phải dữ liệu pilot mới hoặc kiểm chứng lại toàn bộ nội dung commit của Chủ/Vỹ. M2 = 0 theo bằng chứng rà trước mốc xong được dashboard mô tả; xác nhận của Vỹ về Day 25 đã được bổ sung trong [biên bản của Vỹ](review-dohongvy.md).
 
 | Lab | M1 đạt / đã kiểm | M2 lab có dấu vết rà trước xong | M3 điểm sửa sau xong | M4 lỗi trọng yếu sau nộp | Nháp đủ phần (UTC+7) | Bản cuối (UTC+7) | M5 phút trôi qua | Phút rà thực | Nguồn |
