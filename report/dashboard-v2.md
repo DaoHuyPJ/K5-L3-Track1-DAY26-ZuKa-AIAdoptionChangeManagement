@@ -28,7 +28,7 @@
 
 ### Triệu chứng
 
-**Ở bước cuối của W1, nhóm đưa bản nháp do Claude Code soạn lên nhánh chính như bản đã xong, rồi mới phát hiện lỗi nội dung ở W3.** Trong cả 3 lab, lịch sử không có dấu vết người thứ hai rà trước mốc đó (0/3). Sau mốc đó có 13 điểm nội dung phải sửa: Day 23 có 11, Day 24 có 2, Day 25 có 0.
+**Ở bước cuối của W1, nhóm đưa bản nháp do Claude Code soạn lên nhánh chính như bản đã xong, rồi mới phát hiện lỗi nội dung ở W3.** Trong cả 3 lab, lịch sử Git không có dấu vết người thứ hai rà trước mốc đó; việc trao đổi ngoài Git cần đối chiếu. Số đếm cũ sau mốc đó là 13 điểm: Day 23 có 11, Day 24 có 2, Day 25 có 0; số Day 23 và tổng 13 đang chờ kiểm lại đơn vị đếm.
 
 **Đơn vị quan sát:** một ca là một bài lab có phần làm chung hoặc chốt chung giữa ít nhất 2 người và có dùng Claude Code.
 
@@ -41,7 +41,7 @@
 
 | Lab | Nháp đủ phần | Bản cuối | Khoảng cách | Điểm sửa nội dung sau mốc "xong" | Căn cứ |
 |---|---|---|---:|---:|---|
-| Day 23 | 09/12, 11:08:36 | 13:04:25 | **116 phút** (115,82 trước làm tròn) | **11** = 2 do tự soi + 9 do người rà | Commit [`ef741f1`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [`bf1032b`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/bf1032b), [`9a5fab5`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5), [`8b74895`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/8b74895) và nhật ký AI |
+| Day 23 | 09/12, 11:08:36 | 13:04:25 | **116 phút** (115,82 trước làm tròn) | **11 sơ bộ** = 2 nhóm tự soi + 9 góp ý; chờ đối chiếu thay đổi bảng điểm | Commit [`ef741f1`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [`bf1032b`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/bf1032b), [`9a5fab5`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5), [`8b74895`](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/8b74895) và nhật ký AI |
 | Day 24 | 10/12, 10:00:27 | 11:17:10 | **77 phút** (76,72 trước làm tròn) | **2** = thời gian thử 6 → 3 tháng; viết lại luật xử lý | Commit [`2b2ab4f`](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/2b2ab4f), [`ecedf5b`](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/ecedf5b) |
 | Day 25 | 11/12, 18:24:36 | 18:51:17 | **27 phút** (26,68 trước làm tròn) | **0** | Commit [`b99d838`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [`b94c47e`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b94c47e), [`1e1d87a`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) |
 
@@ -49,9 +49,9 @@
 
 **Ca rõ nhất, Day 23.** Bản nháp ghi lỗ tối đa của đợt thử là **16,5 triệu đồng**. Số này đã được đối chiếu giữa slide và bảng lộ trình, rồi còn nguyên sau lần tự soi theo rubric lúc 11:15. Người rà chỉ ra nó chỉ tính phút duyệt, trong khi chính bài đó bố trí 2 người trực 17 giờ mỗi ngày. Sau khi giảm còn 1 người mỗi ca và tính theo giờ trực, số đúng là khoảng **84 triệu đồng**, gấp hơn 5 lần. Con số này nằm ngay trong ô kết luận của slide xin duyệt.
 
-**Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35. Trưởng nhóm Day 25 xác nhận trước 18:28 chưa có góp ý ngoài GitHub và diff `report/team/` đến bản cuối có 0 điểm sửa nội dung. Commit cuối trên `main` là [`1e1d87a`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) lúc 18:51:17, chỉ chỉnh câu chữ `TASK.md`/`TEAM.md`; M5 vẫn tính thời gian hoàn thiện hồ sơ nên dùng **27 phút**, không loại commit này vì ít thay đổi nội dung.
+**Day 25 có 0 điểm sửa nhưng chưa chắc là tốt.** Bảng phân công giao 4 bài cho 3 người. Trên thực tế một người dùng Claude Code soạn nháp cả 4 bài trong một commit lúc 18:24, và Bài 1–3 được ghi "đã chốt" lúc 18:28. Commit đầu tiên của thành viên khác sau bản nháp là lúc 18:35. Trưởng nhóm Day 25 từng xác nhận trước 18:28 chưa có góp ý ngoài GitHub của Vỹ hoặc Chủ; thông tin này đang được đối chiếu với lời Chủ. Mốc M2 là nháp đủ phần lên `main` lúc **18:24:36**, sớm hơn mốc ghi "đã chốt"; góp ý trước 18:28 chưa đủ chứng minh xảy ra trước mốc M2. Diff `report/team/` đến bản cuối có 0 điểm sửa nội dung. Commit cuối trên `main` là [`1e1d87a`](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) lúc 18:51:17, chỉ chỉnh câu chữ `TASK.md`/`TEAM.md`; M5 vẫn tính thời gian hoàn thiện hồ sơ nên dùng **27 phút**, không loại commit này vì ít thay đổi nội dung.
 
-**Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi những người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; nếu chỉ tính M2 thì là 0/4.
+**Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi những người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; M2 của bốn lab cũng chưa thể chốt khi ba lab cũ còn cần đối chiếu.
 
 **Hạn chế của bằng chứng**
 
@@ -76,7 +76,7 @@
 | Câu hỏi cần giải | Framework | Kết quả và thay đổi trong thiết kế |
 |---|---|---|
 | Bước nào AI làm, bước nào người phải giữ? (A1) | **Mollick** | Hiện cả việc chọn kết luận lẫn soạn chữ đều giao AI trong một lượt. Vì vậy thiết kế mới tách "chọn kết luận" về `Just Me` và cắt nháp theo từng phần có người phụ trách |
-| Lỗi lọt qua lớp kiểm nào? (A2) | **Chuỗi kiểm soát tin cậy** | Trước AI: không yêu cầu nêu giả định. Trong: chỉ kiểm "các tệp khớp nhau", mà số sai chép đúng ở mọi tệp thì vẫn khớp. Sau: chỉ có người rà, và đến muộn. Vì vậy thêm bảng căn cứ và bước tính lại độc lập |
+| Lỗi lọt qua lớp kiểm nào? (A2) | **Chuỗi kiểm soát tin cậy** | Day 23 có đối chiếu các tệp và tự soi theo rubric, nhưng vẫn bỏ sót tính lại độc lập chi phí theo giờ trực; một số sai có thể khớp ở mọi tệp. Bằng chứng phù hợp với giả thuyết thiếu lớp kiểm độc lập, chưa xác định nguyên nhân duy nhất. Vì vậy thêm bảng căn cứ và bước tính lại độc lập |
 
 Không dùng ADKAR vì chưa có bằng chứng người dùng không muốn hoặc không biết dùng. Không dùng Readiness Check vì công cụ đã được dùng và use case đã rõ.
 
@@ -96,7 +96,7 @@ Không dùng ADKAR vì chưa có bằng chứng người dùng không muốn ho�
 |---|---|---|
 | Triệu chứng, vùng, workflow | Bản nháp thành "bản xong" trước khi người thứ hai đọc · **Workflow** · W1 → W3 | Số sai trong kết luận qua được bước tự kiểm · **Tin cậy** · W2 |
 | Bằng chứng | 0/3 lab có dấu vết rà trước mốc "xong". Day 25: nháp cả 4 bài trong một commit, 4 phút sau ghi đã chốt Bài 1–3 | Day 23: 16,5 triệu còn nguyên sau lần tự soi, người rà sửa thành khoảng 84 triệu. Day 22: có số AI nhớ sẵn không nằm trong nguồn |
-| **Nguyên nhân gốc** | **Luồng việc không có điểm bàn giao bắt buộc giữa "nháp" và "xong".** AI soạn nhanh cả bài nên việc chia phần mất tác dụng, và rà chéo bị đẩy xuống cuối | **Không có bước kiểm độc lập cho số trọng yếu.** Bước kiểm hiện tại chỉ hỏi "các tệp có khớp nhau không", không hỏi "số này tính từ giả định nào" |
+| **Nguyên nhân gốc** | **Luồng việc không có điểm bàn giao bắt buộc giữa "nháp" và "xong".** AI soạn nhanh cả bài nên việc chia phần mất tác dụng, và rà chéo bị đẩy xuống cuối | **Thiếu bước kiểm độc lập cho số trọng yếu.** Day 23 đã đối chiếu các tệp và tự soi rubric nhưng chưa tính lại chi phí từ giả định giờ trực; đây là giả thuyết giải thích phù hợp, cần kiểm thêm |
 | Cách giải thích khác | Do sát hạn nộp. Kiểm lại: so lab có trên 24 giờ với lab trong ngày ở mốc ngày 60 | Do thiếu dữ liệu đầu vào. Kiểm lại: ghi loại lỗi (thiếu dữ liệu, sai giả định, sai phép tính) ở baseline M1 |
 | Framework | Mollick | Chuỗi kiểm soát tin cậy |
 | **Can thiệp chính** | Mỗi phần có người phụ trách tự chốt ý chính trước khi gọi Claude Code; nháp nằm trên nhánh riêng; chỉ vào `main` khi người khác đã duyệt pull request | Mỗi nháp kèm **bảng căn cứ**; người rà **tính lại từ đầu vào** mọi số trọng yếu trước khi xem cách AI tính |
