@@ -61,7 +61,7 @@
 
 ### Góp ý còn mở ngoài phạm vi rà của Vỹ
 
-- **Chặn · `TEAM.md` thiếu cột `MSSV`:** theo [SUBMISSION.md](../SUBMISSION.md#2-hồ-sơ-phải-có-trong-fork), bảng thành viên ở `TEAM.md` bắt buộc có `MSSV` của cả 4 thành viên (kể cả nhóm trưởng). Vỹ không tự thêm cột vì chưa có MSSV của Huy, Chủ và Anh trong repo này; đề nghị Huy bổ sung cột `MSSV` (MSSV của Vỹ là `2A202604107`).
+- **Chặn (đã bổ sung khung trong PR #3, còn chờ thành viên điền nốt) · `TEAM.md` thiếu cột `MSSV` và định dạng `HoVaTen-MSSV`:** theo [SUBMISSION.md](../SUBMISSION.md#2-hồ-sơ-phải-có-trong-fork) và mẫu gốc của repo đề, bảng thành viên bắt buộc có cột `MSSV` và mục cá nhân theo mẫu `HoVaTen-MSSV`. Đã khôi phục cột `MSSV` (điền MSSV đã xác minh của Huy `2A202603642`, Chủ `2A202603873`, Vỹ `2A202604107`) và đổi mục của Vỹ thành `DoHongVy-2A202604107`; còn chờ Vũ Đức Anh điền `MSSV` và Huy, Chủ, Anh cập nhật tiêu đề `HoVaTen-MSSV`.
 
 ## 5. Xác nhận phần việc của Đỗ Hồng Vỹ
 

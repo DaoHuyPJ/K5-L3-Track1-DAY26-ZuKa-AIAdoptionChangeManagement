@@ -5,12 +5,12 @@
 
 ## Thành viên
 
-| STT | Họ và tên | Vai trò | Phân công |
-|---:|---|---|---|
-| 1 | Đào Quang Huy | Nhóm trưởng · Điều phối và quyết định | Khóa phạm vi, can thiệp A1, chốt memo, nộp link fork |
-| 2 | Vũ Văn Chủ | Bằng chứng và QA | Kiểm bằng chứng Day 23–25, nguyên nhân A2, chỉ số M1 và M4 |
-| 3 | Vũ Đức Anh | Workflow và đo lường | Rà AS-IS/TO-BE, bàn giao, chỉ số M3 và M5 |
-| 4 | Đỗ Hồng Vỹ | Lộ trình và quyết định | Kiểm bằng chứng Day 25, chỉ số M2, lộ trình, luật quyết định, memo khớp dashboard |
+| STT | Họ và tên | MSSV | Vai trò | Phân công |
+|---:|---|---|---|---|
+| 1 | Đào Quang Huy | 2A202603642 | Nhóm trưởng · Điều phối và quyết định | Khóa phạm vi, can thiệp A1, chốt memo, nộp link fork |
+| 2 | Vũ Văn Chủ | 2A202603873 | Bằng chứng và QA | Kiểm bằng chứng Day 23–25, nguyên nhân A2, chỉ số M1 và M4 |
+| 3 | Vũ Đức Anh | ⚠️ CẦN ĐIỀN | Workflow và đo lường | Rà AS-IS/TO-BE, bàn giao, chỉ số M3 và M5 |
+| 4 | Đỗ Hồng Vỹ | 2A202604107 | Lộ trình và quyết định | Kiểm bằng chứng Day 25, chỉ số M2, lộ trình, luật quyết định, memo khớp dashboard |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
@@ -32,7 +32,7 @@
 - **Minh chứng:** [Dashboard mục 6–7](report/dashboard-v2.md#6-workflow-trước-và-sau), [biên bản rà và kiểm từng chỉ số](report/review-vuducanh.md), [bảng theo dõi M1–M5 và phút rà](report/metric-tracker.md), [kết quả rà trong memo](report/decision-memo.md#sử-dụng-ai).
 - **Điều đã học:** Từ B2, sửa xong chưa đủ để chốt: phải trả lại người nêu góp ý để tính lại và đóng `Chặn`. M5 = 77 phút là thời gian trôi qua giữa hai commit, không phải 77 phút công sức rà; vì vậy bảng theo dõi phải giữ riêng cột phút rà và không điền 0 khi chưa đo.
 
-### DoHongVy
+### DoHongVy-2A202604107
 
 - **Công việc đã làm:** Ngày 12/12/2026, trực tiếp xác nhận thực tế ngoài GitHub của Day 25 (chưa đọc/góp ý trước 18:28 nên giữ M2 = 0/3) và xác nhận nhận vai trò Owner M2 cùng việc thử gộp PR chưa duyệt trước 19/12/2026. Dùng Antigravity (Gemini) hỗ trợ kiểm diff `b99d838...6b46cdd` và commit cuối `1e1d87a` trong `report/team/` của Day 25, thử 3 ca giả định mục 9, rà lộ trình 30–60–90 ngày và đối chiếu memo–dashboard. Đã sửa đồng bộ điều kiện qua Ngày 60 đủ 5 chỉ số, vá lỗ hổng biên `M4 ≥ 1` ở mục 9 dòng 3, bổ sung lưu ý lịch Tết 06/02/2027 và nêu góp ý bổ sung cột MSSV theo `SUBMISSION.md`.
 - **Minh chứng:** [Dashboard mục 2, 8, 9](report/dashboard-v2.md#8-lộ-trình-306090-ngày), [biên bản rà của Vỹ](report/review-dohongvy.md), [kết quả rà trong memo](report/decision-memo.md#sử-dụng-ai), [góp ý trên PR #2](https://github.com/DaoHuyPJ/K5-L3-Track1-DAY26-ZuKa-AIAdoptionChangeManagement/pull/2), nhánh `vy/ra-cheo-lab26`.
