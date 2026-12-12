@@ -1,0 +1,70 @@
+# Memo quyết định · Claude Code trong bài lab nhóm
+
+**Ngày:** 12/12/2026 · **Người quyết định:** Đào Quang Huy (nhóm trưởng) · **Chi tiết:** [Dashboard v2](dashboard-v2.md)
+
+## Quyết định: SỬA
+
+Nhóm tiếp tục dùng Claude Code để soạn nháp, nhưng **không đưa bản nháp vào nhánh chính khi chưa có người thứ hai duyệt và tính lại các số trọng yếu**. Đây là đề xuất có điều kiện: hiện trạng đã đo trên 3 lab, còn luồng mới chưa chạy thử.
+
+## 1. Triệu chứng và nguyên nhân
+
+Khi làm phần bài chung, bản nháp do Claude Code soạn được coi là xong trước khi người khác đọc, rồi lỗi mới lộ ra ở bước rà chéo (W3). Có hai nguyên nhân gốc:
+
+- **A1, workflow:** không có điểm bàn giao bắt buộc giữa "nháp" và "xong". AI soạn cả bài trong một lượt nên việc chia phần mất tác dụng.
+- **A2, tin cậy:** không ai kiểm độc lập các số trọng yếu. Bước tự kiểm chỉ xem các tệp có khớp nhau không.
+
+## 2. Bằng chứng và framework
+
+- Trong 3 lab gần nhất (Day 23–25, 09–11/12/2026), **0/3 lab** có dấu vết người thứ hai rà trước mốc "xong". Sau mốc đó phải sửa **13 điểm nội dung**, riêng Day 23 là 11.
+- Day 23: chi phí đợt thử **16,5 triệu đồng** vẫn còn nguyên sau lần tự soi theo rubric. Người rà phát hiện cách tính bỏ sót giờ trực; số sửa lại là khoảng **84 triệu đồng**.
+- Day 25: không có điểm sửa nào, nhưng Bài 1–3 được ghi "đã chốt" 4 phút sau bản nháp. Vì vậy không thể kết luận là không có lỗi.
+
+Phân tích theo **Mollick** cho thấy việc chọn kết luận đang bị giao luôn cho AI, nên nhóm đưa việc này về cho người. **Chuỗi kiểm soát tin cậy** cho thấy lớp bị thiếu là tính lại độc lập, nên nhóm thêm bảng căn cứ.
+
+Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, và git không ghi lại trao đổi ngoài repo.
+
+## 3. Can thiệp chính
+
+| Nguyên nhân | Thay đổi | Phụ trách | Xong khi |
+|---|---|---|---|
+| A1 | Người phụ trách tự chốt ý chính trước khi gọi AI; nháp ở nhánh riêng; cần 1 người khác duyệt mới vào `main` | Đào Quang Huy | `main` bắt buộc 1 lượt duyệt, có mẫu pull request |
+| A2 | Nháp kèm bảng căn cứ; người rà tính lại số trọng yếu trước khi xem cách AI tính | Vũ Văn Chủ | 100% số trọng yếu có tên người tính lại |
+
+## 4. Căn cứ quyết định
+
+| Chỉ số | Hiện tại | Mục tiêu |
+|---|---|---|
+| M1 · Nhận định đúng căn cứ trong nháp AI | Chưa đo | ≥ 90% |
+| M2 · Lab được rà chéo trước mốc "xong" | 0/3 | 100% |
+| M3 · Điểm sửa nội dung sau mốc "xong" | 11 – 2 – 0 | ≤ 2 ở mọi lab |
+| M4 · Lỗi trọng yếu lọt vào bản nộp | Chưa đo | 0 |
+| M5 · Thời gian từ nháp đủ phần đến bản cuối | Trung vị 77 phút | ≤ 120 phút |
+
+**Không chọn Tiếp tục** vì M2 và M3 chưa đạt, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 23 phút nhưng không có dấu vết rà trước.
+
+**Nhóm sẽ đổi quyết định khi:**
+
+- **Sang Dừng:** có nội dung bịa trình bày như thật, lộ dữ liệu cá nhân, hoặc M4 ≥ 1 ở 2 lab trong cùng kỳ. Khi đó người tự viết, và chỉ thử lại sau khi sửa kiểm soát.
+- **Sang Dừng một phần:** M1 < 80% trên ít nhất 60 nhận định. Khi đó AI chỉ soạn chữ, người tính mọi số.
+- **Sang Tiếp tục thử:** cả 5 chỉ số đạt mục tiêu trên ít nhất 3 lab, xét ngày 12/02/2027. Chỉ áp dụng cố định nếu ngày 14/03/2027 vẫn đạt.
+
+## 5. Việc tiếp theo
+
+| Việc | Ai | Hạn | Kiểm lại bằng |
+|---|---|---|---|
+| Đo baseline M1, M4 trên 3 lab cũ, 20 nhận định mỗi lab | Vũ Văn Chủ | 19/12/2026 | Bảng 60 dòng có nguồn; Anh kiểm lại ngẫu nhiên 10 dòng |
+| Bật bắt buộc 1 lượt duyệt cho `main`. [Mẫu pull request kèm bảng căn cứ](../.github/pull_request_template.md) đã soạn ngày 12/12 | Đào Quang Huy | 19/12/2026 | Thử gộp khi chưa duyệt: phải bị chặn |
+| Lập bảng theo dõi M1–M5 và phút rà | Vũ Đức Anh | 19/12/2026 | Nhập lại số Day 23–25, phải ra đúng 0/3, 11–2–0 và 77 phút |
+| Chạy luồng mới trên 1 lab, họp quyết định lần đầu | Cả nhóm, Huy chủ trì | 13/01/2027 | M2 đạt, M4 = 0 |
+
+## Sử dụng AI
+
+- **Dùng vào việc gì:** Claude Code đọc đề, trích mốc thời gian và thay đổi từ lịch sử git cùng nhật ký AI của các lab cũ, đề xuất nguyên nhân, soạn nháp toàn bộ dashboard và memo.
+- **Dữ liệu:** không tạo phỏng vấn, log hay kết quả thử. Số chưa có được ghi "Chưa đo". Ngưỡng và mục tiêu là đề xuất.
+- **Kiểm lại:** số trong mục 2 được đối chiếu với commit gốc bằng lệnh git. Việc phân loại "điểm sửa nội dung" do AI đề xuất.
+- **Rà chéo của nhóm (bắt buộc trước khi nộp, theo chính can thiệp A1).** Đào Quang Huy là người soạn nên không tính là người rà:
+
+| Người rà | Phần rà | Kết quả, đã giữ hoặc sửa gì |
+|---|---|---|
+| Vũ Văn Chủ | Mục 2, số 13 điểm sửa, nguyên nhân A2 | ⚠️ CẦN ĐIỀN |
+| Vũ Đức Anh | Workflow, ngưỡng M1–M5, luật quyết định | ⚠️ CẦN ĐIỀN |
