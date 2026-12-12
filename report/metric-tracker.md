@@ -8,11 +8,11 @@ M2/M3 nhập lại từ dashboard mục 2/7; M5 đã đối chiếu trực tiế
 
 | Lab | M1 đạt / đã kiểm | M2 lab có dấu vết rà trước xong | M3 điểm sửa sau xong | M4 lỗi trọng yếu sau nộp | Nháp đủ phần (UTC+7) | Bản cuối (UTC+7) | M5 phút trôi qua | Phút rà thực | Nguồn |
 |---|---|---:|---:|---|---|---|---:|---|---|
-| Day 23 | Chưa đo | 0 | 11 | Chưa đo | 09/12/2026 11:08:36 | 09/12/2026 13:03:48 | 115 | Chưa đo | [Nháp ef741f1](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [cuối 9a5fab5](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/9a5fab5) |
+| Day 23 | Chưa đo | 0 | 11 | Chưa đo | 09/12/2026 11:08:36 | 09/12/2026 13:04:25 | 116 | Chưa đo | [Nháp ef741f1](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/ef741f1), [cuối 8b74895](https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap/commit/8b74895) |
 | Day 24 | Chưa đo | 0 | 2 | Chưa đo | 10/12/2026 10:00:27 | 10/12/2026 11:17:10 | 77 | Chưa đo | [Nháp 2b2ab4f](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/2b2ab4f), [cuối ecedf5b](https://github.com/DaoHuyPJ/K5-Track1-Day24-2A202603642-DaoQuangHuy-AI-Product-Economics/commit/ecedf5b) |
 | Day 25 | Chưa đo | 0 | 0 | Chưa đo | 11/12/2026 18:24:36 | 11/12/2026 18:51:17 | 27 | Chưa đo | [Nháp b99d838](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/b99d838), [cuối 1e1d87a](https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management/commit/1e1d87a) |
 
-Tổng hợp: **M1 Chưa đo; M2 = 0/3 = 0%; M3 = 11–2–0, tổng 13, trung vị 2; M4 Chưa đo; M5 = 115–77–27 phút, trung vị hiển thị 77 phút.** M5 chưa làm tròn là 115,20; 76,7167; 26,6833 phút; trung vị chính xác 76,7167 phút. Số 116–77–23 ở lượt đầu đã được hiệu chỉnh; Day 25 lấy commit cuối thay mốc tích checklist. Phút rà thực Chưa đo, không suy từ M5. Không cộng Lab 26 vào baseline ba lab này.
+Tổng hợp: **M1 Chưa đo; M2 = 0/3 = 0%; M3 = 11–2–0, tổng 13, trung vị 2; M4 Chưa đo; M5 = 116–77–27 phút, trung vị hiển thị 77 phút.** M5 chưa làm tròn là 115,8167; 76,7167; 26,6833 phút; trung vị chính xác 76,7167 phút. Số 116–77–23 ở lượt đầu đã được hiệu chỉnh; cả ba lab đều lấy commit cuối trên nhánh chính (Day 23 là `8b74895`, Day 25 là `1e1d87a`). Phút rà thực Chưa đo, không suy từ M5. Không cộng Lab 26 vào baseline ba lab này.
 
 ## Cách điền kỳ thử
 

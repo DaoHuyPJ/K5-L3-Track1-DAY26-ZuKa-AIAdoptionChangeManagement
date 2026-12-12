@@ -1,5 +1,7 @@
 # Kết quả rà của Vũ Đức Anh · Workflow và đo lường
 
+> **Đính chính M5, 12/12/2026:** Day 23 còn commit cuối `8b74895` lúc 13:04:25, nên M5 là 116 phút (6.949 giây), không phải 115. Baseline hiện hành là **116–77–27 phút**, trung vị vẫn **77 phút**. Nội dung bên dưới giữ nguyên như lúc rà.
+
 **Ngày:** 12/12/2026 · **Phạm vi:** dashboard mục 6–7, việc được giao ở memo mục 5. Codex hỗ trợ rà và tính toán; không ghi nhận đây là pilot hoặc người thật đã duyệt độc lập. Các sửa đổi nằm trên `huy/ra-cheo-lab26`.
 
 **Cập nhật sau khi lấy phần của Vỹ:** MSSV của Anh là **2A202603714**, đã đối chiếu với README bài Lab 12 của chính Anh; bảng thành viên và cả bốn tiêu đề cá nhân đã đủ định dạng `HoVaTen-MSSV`. Phần kiểm phép tính 116–77–23 bên dưới là lượt rà ban đầu theo hướng dẫn. Baseline M5 hiện hành đã kiểm trực tiếp sáu commit gốc và hiệu chỉnh thành **115–77–27 phút**, xem phần bổ sung cuối tệp.

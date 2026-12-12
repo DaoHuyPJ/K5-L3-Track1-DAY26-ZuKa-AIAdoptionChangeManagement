@@ -41,7 +41,7 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 | M4 · Lỗi trọng yếu lọt vào bản nộp | Chưa đo | 0 |
 | M5 · Thời gian từ nháp đủ phần đến bản cuối | Trung vị 77 phút | Trung vị ≤ 120 phút |
 
-**Không chọn Tiếp tục** vì M2 và M3 chưa đạt, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 27 phút đến commit cuối nhưng không có dấu vết rà trước. Sau đối chiếu thời gian commit gốc, baseline M5 sửa từ 116–77–23 thành 115–77–27 phút; trung vị hiển thị vẫn 77 phút.
+**Không chọn Tiếp tục** vì M2 và M3 chưa đạt, M1 và M4 chưa có số. **Không chọn Dừng** vì chưa có bằng chứng lỗi trọng yếu lọt vào bản nộp, và ở Day 23 người rà đã chặn được lỗi. Tốc độ không làm đổi kết luận: Day 25 chỉ mất 27 phút đến commit cuối nhưng không có dấu vết rà trước. Sau đối chiếu thời gian commit gốc, baseline M5 sửa từ 116–77–23 thành 116–77–27 phút; trung vị hiển thị vẫn 77 phút.
 
 **Nhóm sẽ đổi quyết định khi:**
 
@@ -64,6 +64,7 @@ Giới hạn: mẫu chỉ có 3 lab với cùng một người soạn chính, v�
 - **Dữ liệu:** không tạo phỏng vấn, log hay kết quả thử. Số chưa có được ghi "Chưa đo". Ngưỡng và mục tiêu là đề xuất.
 - **Kiểm lại:** số trong mục 2 được đối chiếu với commit gốc bằng lệnh git. Việc phân loại "điểm sửa nội dung" do AI đề xuất.
 - **Phần Vũ Đức Anh, có AI hỗ trợ:** dùng Codex đọc mục 6–7, mô phỏng W1–W3 trên giấy với chính Lab 26, rà các nhánh thiếu người/thiếu nguồn và lập bảng theo dõi. Dùng Python tính lại bộ số 116, 77, 23 của hướng dẫn; sau đó truy xuất sáu commit gốc qua GitHub API, tính chênh lệch đến giây và hiệu chỉnh M5 thành 115–77–27 phút, trung vị hiển thị vẫn 77. Đây là rà tài liệu có AI hỗ trợ, chưa phải pilot hay xác nhận duyệt độc lập của một người; không suy đoán trải nghiệm cá nhân hoặc phút rà chưa có log.
+- **Hiệu chỉnh M5 lần cuối:** Claude Code (Huy dùng) phát hiện Day 23 còn commit cuối `8b74895` lúc 13:04:25 mà bộ số 115–77–27 của Anh chưa tính. Đã kiểm bằng git và sửa thành 116–77–27 phút để cả ba lab dùng cùng quy tắc; trung vị và quyết định không đổi.
 - **Phần Đỗ Hồng Vỹ, có AI hỗ trợ:** dùng Antigravity (Gemini) truy xuất lịch sử commit và diff Day 25 qua GitHub API, chạy thử 3 ca giả định của mục 9 và đối chiếu từng số liệu giữa memo với dashboard. Vỹ trực tiếp xác nhận thực tế ngoài GitHub của Day 25 (chưa đọc/góp ý trước 18:28 → giữ 0/3), xác nhận nhận phần việc M2/hạn 19/12 và kiểm lại toàn bộ sửa đổi; chưa thay thế lượt duyệt độc lập trên pull request.
 - **Rà chéo của nhóm (bắt buộc trước khi nộp, theo chính can thiệp A1).** Bản nháp đã vào `main` trước khi rà, nên đây là rà bù theo hành động của M2. Đào Quang Huy là người soạn nên không tính là người rà:
 
