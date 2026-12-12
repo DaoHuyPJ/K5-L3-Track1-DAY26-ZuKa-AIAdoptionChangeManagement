@@ -55,6 +55,8 @@
 
 **Chính bài Lab 26 này lặp lại triệu chứng.** Ngày 12/12/2026, Claude Code soạn nháp trọn gói dashboard và memo (commit `434562f`, 11:16). Pull request #1 được gộp vào `main` lúc 11:20, khi những người rà chưa đọc và phần của họ còn để trống. Mở pull request mà không bắt buộc duyệt thì chưa chặn được lỗi, nên A1 phải gồm cả cài đặt bắt buộc 1 lượt duyệt. Ca này ghi riêng, **không cộng vào baseline** vì chưa có bản cuối để đếm M3 và M5; nếu chỉ tính M2 thì là 0/4.
 
+Bản có phần rà của nhóm vào `main` lúc 21:01 cùng ngày qua pull request #4. Trước đó Chủ, Anh và Vỹ đã có biên bản rà, nhưng **chưa ai bấm duyệt trên GitHub** và `main` chưa bật bắt buộc duyệt. Vì vậy can thiệp A1 chưa được thực hiện đầy đủ ngay ở bài này; việc bật bắt buộc duyệt giao cho Huy, hạn 19/12/2026.
+
 **Hạn chế của bằng chứng**
 
 - Chỉ có 3 ca, cùng một người soạn chính. Không suy ra cho các nhóm khác.
