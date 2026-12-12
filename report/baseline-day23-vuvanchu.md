@@ -85,4 +85,3 @@ Chủ xác nhận link nộp là repo cá nhân. Các phép rà dưới đây đ
 | Slide Markdown: 84 triệu, 500 ca và ngày 75 | Khớp dự toán và điều kiện xét cổng ở hai tệp được dẫn. Kiểm tra này chưa đối chiếu hình ảnh PDF/HTML hoặc toàn bộ nội dung slide. |
 
 **Kết luận riêng bản cá nhân:** trong tám nhóm đã kiểm chưa thấy sai số học trọng yếu. Đây là kiểm phạm vi hẹp của commit hiện thấy, không xác nhận trạng thái nộp tại thời điểm nộp, chưa kiểm toàn bộ bài hay nhận xét người chấm; do đó không ghi M4 toàn bài là 0.
-
